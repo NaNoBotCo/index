@@ -5,7 +5,7 @@
  "publisher": "NaNoBotCo",
  "contact": "nan@motdang.net",
  "home": "https://nanobotco.github.io/index/",
- "read": "2026-11-29",
+ "read": "2026-11-30",
  "price": {
   "attribution": "free, with attribution — name the work and link back",
   "commercial": "free too; CC BY 4.0 permits commercial use. Say where it came from."
@@ -16,15 +16,15 @@
  },
  "totals": {
   "corpora": 18,
-  "records": 311076,
+  "records": 311274,
   "sites": 20,
-  "pages": 115212,
+  "pages": 115215,
   "repos": 75,
   "clones_14d": 6017,
   "cloners_14d": 3134,
   "viewers_14d": 46,
-  "downloads": 150,
-  "read": "2026-11-29"
+  "downloads": 151,
+  "read": "2026-11-30"
  },
  "corpora": [
   {
@@ -68,7 +68,7 @@
     },
     {
      "label": "pages",
-     "value": 101248,
+     "value": 101249,
      "stale": null,
      "source": "https://motdang.net/sitemap.xml",
      "method": "sitemap"
@@ -85,7 +85,7 @@
    "counts": [
     {
      "label": "listings",
-     "value": 22190,
+     "value": 22388,
      "stale": null,
      "source": "/Users/annikapeacock/Developer/claude code projects/manuscript-crawler/crawler/catalog.db",
      "method": "sqlite"
@@ -133,7 +133,7 @@
     },
     {
      "label": "downloads",
-     "value": 37,
+     "value": 38,
      "stale": null,
      "source": "NaNoBotCo/thai-rtgs-romanisation-lexicon",
      "method": "hf_downloads"
@@ -366,7 +366,7 @@
    "name": "motdang.net",
    "url": "https://motdang.net",
    "note": "directory",
-   "pages": 101248,
+   "pages": 101249,
    "stale": null
   },
   {
@@ -408,7 +408,7 @@
    "name": "hongdam.net",
    "url": "https://hongdam.net",
    "note": "cards",
-   "pages": 978,
+   "pages": 980,
    "stale": null
   },
   {
@@ -416,7 +416,7 @@
    "url": "https://hakfarang.net",
    "note": "ฮักฝรั่ง",
    "pages": null,
-   "stale": "2026-11-29"
+   "stale": "2026-11-30"
   },
   {
    "name": "offrampt.net",
