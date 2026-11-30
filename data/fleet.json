@@ -917,6 +917,17 @@
       "repo": "https://github.com/NaNoBotCo/rules-nobody-made"
     },
     {
+      "id": "p-vs-np",
+      "name": "P = NP: A Ghost Story",
+      "th": "P = NP: เรื่องผี",
+      "url": "https://nanobotco.github.io/p-vs-np/",
+      "note": "P vs NP on 30 Nov 2026 as a ghost story with sources: a haunted house to colour, a graveyard of questions machines closed since September, five doors, locks that spring open when you cut the slash",
+      "lane": "directory",
+      "audience": "all",
+      "sitemap": "https://nanobotco.github.io/p-vs-np/sitemap.xml",
+      "repo": "https://github.com/NaNoBotCo/p-vs-np"
+    },
+    {
       "id": "patreon",
       "name": "Patreon",
       "url": "https://www.patreon.com/nanobotco",
