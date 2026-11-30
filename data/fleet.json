@@ -918,10 +918,10 @@
     },
     {
       "id": "p-vs-np",
-      "name": "P = NP: A Ghost Story",
-      "th": "P = NP: เรื่องผี",
+      "name": "P vs NP: A Ghost Story",
+      "th": "P กับ NP: เรื่องผี",
       "url": "https://nanobotco.github.io/p-vs-np/",
-      "note": "P vs NP on 30 Nov 2026 as a ghost story with sources: a haunted house to colour, a graveyard of questions machines closed since September, five doors, locks that spring open when you cut the slash",
+      "note": "P vs NP as a ghost story with sources: a house to haunt and real solvers, a graveyard of questions machines reached in autumn 2026, five doors, a library nobody has read. The official status sits in a strip on top",
       "lane": "directory",
       "audience": "all",
       "sitemap": "https://nanobotco.github.io/p-vs-np/sitemap.xml",
