@@ -1,10 +1,10 @@
 THE INDEX
 Everything NaNoBotCo holds, counted once, at one address.
-Counted 2026-12-04 · Peacock, Nan · nan@motdang.net
+Counted 2026-12-05 · Peacock, Nan · nan@motdang.net
 ==============================================================================
 
 TOTALS
-  corpora 18 · records 313,213 · sites 20 · pages 116,868 · repositories 75
+  corpora 18 · records 313,218 · sites 20 · pages 116,865 · repositories 75
   fourteen days: 6,017 clones by 3,134 machines · 46 human viewers · dataset downloads 136
 
 PRICE
@@ -15,21 +15,21 @@ CORPORA
 ------------------------------------------------------------------------------
   Lanna manuscripts
     Tai Tham and Khom manuscripts crawled from the Digital Library of Northern Thai Manuscripts, catalogued and published as a wiki
-    6,986 manuscripts · 120,178 page images
+    6,986 manuscripts (last read 2026-12-05) · 120,178 page images (last read 2026-12-05)
     https://wichaa.net/
     provenance: each manuscript names its source library and shelfmark; page images served from R2
     licence: CC BY 4.0 · DOI: none yet
 
   Mot Dang
     Thai-first city directory for Chiang Mai and Chiang Rai: places, hours, phones, pins, shelves and answer pages
-    94,605 place records · 102,894 pages
+    94,610 place records · 102,888 pages
     https://motdang.net/
     provenance: record-level sources on every place; field-level provenance in the Hugging Face export
     licence: CC BY 4.0 · DOI: none yet
 
   Amulet market
     Thai amulet listings read from Lazada Thailand, with the vernacular vocabulary they carry
-    22,581 listings
+    22,581 listings (last read 2026-12-05)
     https://wichaa.net/
     provenance: each item keeps its source id and the search page it came from
     licence: CC BY 4.0 · DOI: none yet
@@ -141,15 +141,15 @@ CORPORA
 
 SITES
 ------------------------------------------------------------------------------
-  motdang.net                 102,894 pages   directory   https://motdang.net
+  motdang.net                 102,888 pages   directory   https://motdang.net
   ask.motdang.net                   1 pages   reader assistant   https://ask.motdang.net
   ai.motdang.net                    1 pages   white-label-ai, seats   https://ai.motdang.net
   demo.motdang.net                  1 pages   white-label-ai, guest demo   https://demo.motdang.net
   wichaa.net                    9,921 pages   the hub   https://wichaa.net
   defiant.to                      133 pages   the company   https://defiant.to
-  hongdam.net                     984 pages   cards   https://hongdam.net
+  hongdam.net                     985 pages   cards   https://hongdam.net
   hakfarang.net                     — pages   ฮักฝรั่ง   https://hakfarang.net
-  offrampt.net                     76 pages   offramp   https://offrampt.net
+  offrampt.net                     78 pages   offramp   https://offrampt.net
   nanobotco.github.io             951 pages   portal and the HODIE ledger   https://nanobotco.github.io
   basque-tables                   206 pages   Basque dining rooms   https://nanobotco.github.io/basque-tables
   carolina-barbecue               199 pages   NC and SC barbecue   https://nanobotco.github.io/carolina-barbecue
