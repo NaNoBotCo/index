@@ -36,6 +36,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.request
@@ -76,6 +77,32 @@ def graphql(token: str, zone: str, start: dt.date, end: dt.date):
             raise
 
 
+ACCOUNT_QUERY = """query($a:String!,$s:Date!,$e:Date!){viewer{accounts(filter:{accountTag:$a}){
+httpRequestsOverviewAdaptiveGroups(limit:2000,filter:{date_geq:$s,date_leq:$e}){
+sum{requests pageViews} dimensions{zoneTag date}}}}}"""
+
+
+def account_wide(token: str, start: dt.date, end: dt.date) -> dict:
+    """{zone id: [(day, requests, pageviews)]} for the zones the token may not open one by one.
+
+    Checked 2026-12-12 on motdang.net and hongdam.net, which answer both ways: within 0.2% on
+    requests, 0.9% on pageviews. It gives no uniques; those rows carry "-" there.
+    """
+    acct = json.load(open(KEYS))["cloudflare"]["account_id"]
+    body = json.dumps({"query": ACCOUNT_QUERY, "variables": {
+        "a": acct, "s": start.isoformat(), "e": end.isoformat()}}).encode()
+    req = urllib.request.Request(f"{API}/graphql", data=body, headers={
+        "Authorization": f"Bearer {token}", "Content-Type": "application/json"})
+    d = json.load(urllib.request.urlopen(req, timeout=60))
+    if d.get("errors"):
+        raise RuntimeError(str(d["errors"][0].get("message")))
+    out: dict = {}
+    for g in d["data"]["viewer"]["accounts"][0]["httpRequestsOverviewAdaptiveGroups"]:
+        out.setdefault(g["dimensions"]["zoneTag"], []).append(
+            (g["dimensions"]["date"], g["sum"]["requests"], g["sum"]["pageViews"]))
+    return out
+
+
 def load() -> dict:
     """(date, zone) -> row, so a re-read of a day replaces it."""
     rows = {}
@@ -97,6 +124,17 @@ def save(rows: dict) -> None:
             fh.write("\t".join(rows[key]) + "\n")
 
 
+def edge_token() -> str:
+    """The saved account token; wrangler's sign-in only if that is missing.
+
+    The sign-in expired 2026-11-11 and could not renew itself, so this ledger, and the
+    numbers on STATE.txt, stopped at 2026-11-10 until 2026-12-12.
+    """
+    tool = os.path.expanduser("~/.claude/bin/token")
+    r = subprocess.run([tool, "get", "CLOUDFLARE_API_TOKEN"], capture_output=True, text=True)
+    return r.stdout.strip() if r.returncode == 0 and r.stdout.strip() else cfauth.token()
+
+
 def main() -> None:
     days = 3
     for a in sys.argv[1:]:
@@ -104,11 +142,12 @@ def main() -> None:
             days = int(a)
     end = dt.date.today()
     start = end - dt.timedelta(days=days - 1)
-    token = cfauth.token()
+    token = edge_token()
 
     zones = [(z["name"], z["id"]) for z in get(f"{API}/zones?per_page=50", token)["result"]]
     rows = load()
     read = skipped = 0
+    wide = None
     for name, zid in sorted(zones):
         try:
             d = graphql(token, zid, start, end)
@@ -117,8 +156,18 @@ def main() -> None:
             skipped += 1
             continue
         if d.get("errors"):
-            print(f"  {name}: {str(d['errors'][0].get('message'))[:90]}", file=sys.stderr)
-            skipped += 1
+            if wide is None:
+                try:
+                    wide = account_wide(token, start, end)
+                except Exception as e:
+                    print(f"  account-wide: {str(e)[:90]}", file=sys.stderr)
+                    wide = {}
+            if zid not in wide:
+                print(f"  {name}: {str(d['errors'][0].get('message'))[:90]}", file=sys.stderr)
+                skipped += 1
+            for day, req, pv in wide.get(zid, []):
+                rows[(day, name)] = [day, name, str(req), str(pv), "-"]
+                read += 1
             continue
         for g in d["data"]["viewer"]["zones"][0]["httpRequests1dGroups"]:
             day = g["dimensions"]["date"]
@@ -138,7 +187,7 @@ def main() -> None:
         print(f"\n{today}")
         for (day, name), r in sorted(rows.items()):
             if day == today:
-                print(f"  {name:<24} {int(r[2]):>9,} req · {int(r[3]):>8,} pv · {int(r[4]):>7,} uniq")
+                print(f"  {name:<24} {int(r[2]):>9,} req · {int(r[3]):>8,} pv · {r[4]:>7} uniq")
 
 
 PEOPLE_QUERY = """query($a:String!,$d:Date!){viewer{accounts(filter:{accountTag:$a}){
