@@ -5,7 +5,7 @@
  "publisher": "NaNoBotCo",
  "contact": "nan@motdang.net",
  "home": "https://nanobotco.github.io/index/",
- "read": "2026-12-13",
+ "read": "2026-12-14",
  "price": {
   "attribution": "free, with attribution — name the work and link back",
   "commercial": "free too; CC BY 4.0 permits commercial use. Say where it came from."
@@ -16,15 +16,15 @@
  },
  "totals": {
   "corpora": 18,
-  "records": 313702,
+  "records": 313936,
   "sites": 20,
-  "pages": 116920,
+  "pages": 116927,
   "repos": 100,
   "clones_14d": 5901,
   "cloners_14d": 2233,
   "viewers_14d": 62,
-  "downloads": 140,
-  "read": "2026-12-13"
+  "downloads": 139,
+  "read": "2026-12-14"
  },
  "corpora": [
   {
@@ -61,7 +61,7 @@
    "counts": [
     {
      "label": "place records",
-     "value": 94612,
+     "value": 94615,
      "stale": null,
      "source": "/Users/annikapeacock/Developer/claude code projects/mot-dang/data/canonical/cm.json, /Users/annikapeacock/Developer/claude code projects/mot-dang/data/canonical/cr.json",
      "method": "local_json_len"
@@ -85,7 +85,7 @@
    "counts": [
     {
      "label": "listings",
-     "value": 23063,
+     "value": 23294,
      "stale": null,
      "source": "/Users/annikapeacock/Developer/claude code projects/manuscript-crawler/crawler/catalog.db",
      "method": "sqlite"
@@ -109,7 +109,7 @@
     },
     {
      "label": "downloads",
-     "value": 32,
+     "value": 30,
      "stale": null,
      "source": "NaNoBotCo/thai-trade-words-chiang-mai",
      "method": "hf_downloads"
@@ -133,7 +133,7 @@
     },
     {
      "label": "downloads",
-     "value": 44,
+     "value": 45,
      "stale": null,
      "source": "NaNoBotCo/thai-rtgs-romanisation-lexicon",
      "method": "hf_downloads"
@@ -408,7 +408,7 @@
    "name": "hongdam.net",
    "url": "https://hongdam.net",
    "note": "cards",
-   "pages": 1025,
+   "pages": 1032,
    "stale": null
   },
   {
@@ -416,7 +416,7 @@
    "url": "https://hakfarang.net",
    "note": "ฮักฝรั่ง",
    "pages": null,
-   "stale": "2026-12-13"
+   "stale": "2026-12-14"
   },
   {
    "name": "offrampt.net",
@@ -808,7 +808,7 @@
    "name": "carolina-barbecue",
    "url": "https://github.com/NaNoBotCo/carolina-barbecue",
    "description": "A directory of barbecue in North and South Carolina: styles, sauces, dishes, pit practice, places, people, events and words — one JSON record each, every field sourced, every page saying what its neighbours are to it. · บาร์บีคิวแคโรไลนาเหนือและใต้ — สไตล์ ซอส อาหาร ร้าน และคน",
-   "pushed": "2026-10-20",
+   "pushed": "2026-12-13",
    "pages": "https://nanobotco.github.io/carolina-barbecue/",
    "license": "CC-BY-4.0",
    "clones_14d": 15,
@@ -976,7 +976,7 @@
    "name": "defiant",
    "url": "https://github.com/NaNoBotCo/defiant",
    "description": "defiant.to — US expat services & medical tourism concierge, Chiang Mai. American healthcare is bullshit; this is the exit map. · บริการสำหรับชาวอเมริกันในเชียงใหม่ และการท่องเที่ยวเชิงการแพทย์",
-   "pushed": "2026-12-12",
+   "pushed": "2026-12-13",
    "pages": "https://nanobotco.github.io/defiant/",
    "license": "CC-BY-4.0",
    "clones_14d": 330,
@@ -1276,7 +1276,7 @@
    "name": "hak-farang",
    "url": "https://github.com/NaNoBotCo/hak-farang",
    "description": "Thai-first guide for Thai partners of farang — money, visas, family · คู่มือภาษาไทยสำหรับคู่ชีวิตชาวไทยของฝรั่ง — เงิน วีซ่า ครอบครัว",
-   "pushed": "2026-10-03",
+   "pushed": "2026-12-13",
    "pages": null,
    "license": "CC-BY-4.0",
    "clones_14d": 12,
