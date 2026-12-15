@@ -5,7 +5,7 @@
  "publisher": "NaNoBotCo",
  "contact": "nan@motdang.net",
  "home": "https://nanobotco.github.io/index/",
- "read": "2026-12-15",
+ "read": "2026-12-16",
  "price": {
   "attribution": "free, with attribution — name the work and link back",
   "commercial": "free too; CC BY 4.0 permits commercial use. Say where it came from."
@@ -16,15 +16,15 @@
  },
  "totals": {
   "corpora": 18,
-  "records": 313938,
+  "records": 313931,
   "sites": 20,
-  "pages": 116936,
+  "pages": 116893,
   "repos": 100,
   "clones_14d": 5780,
   "cloners_14d": 2176,
   "viewers_14d": 67,
-  "downloads": 142,
-  "read": "2026-12-15"
+  "downloads": 158,
+  "read": "2026-12-16"
  },
  "corpora": [
   {
@@ -61,14 +61,14 @@
    "counts": [
     {
      "label": "place records",
-     "value": 94617,
+     "value": 94610,
      "stale": null,
      "source": "/Users/annikapeacock/Developer/claude code projects/mot-dang/data/canonical/cm.json, /Users/annikapeacock/Developer/claude code projects/mot-dang/data/canonical/cr.json",
      "method": "local_json_len"
     },
     {
      "label": "pages",
-     "value": 102904,
+     "value": 102860,
      "stale": null,
      "source": "https://motdang.net/sitemap.xml",
      "method": "sitemap"
@@ -109,7 +109,7 @@
     },
     {
      "label": "downloads",
-     "value": 31,
+     "value": 35,
      "stale": null,
      "source": "NaNoBotCo/thai-trade-words-chiang-mai",
      "method": "hf_downloads"
@@ -133,7 +133,7 @@
     },
     {
      "label": "downloads",
-     "value": 46,
+     "value": 53,
      "stale": null,
      "source": "NaNoBotCo/thai-rtgs-romanisation-lexicon",
      "method": "hf_downloads"
@@ -157,7 +157,7 @@
     },
     {
      "label": "downloads",
-     "value": 27,
+     "value": 29,
      "stale": null,
      "source": "NaNoBotCo/thai-place-name-romanisation-benchmark",
      "method": "hf_downloads"
@@ -174,7 +174,7 @@
    "counts": [
     {
      "label": "downloads",
-     "value": 38,
+     "value": 41,
      "stale": null,
      "source": "NaNoBotCo/mot-dang-chiang-mai-chiang-rai",
      "method": "hf_downloads"
@@ -366,7 +366,7 @@
    "name": "motdang.net",
    "url": "https://motdang.net",
    "note": "directory",
-   "pages": 102904,
+   "pages": 102860,
    "stale": null
   },
   {
@@ -408,7 +408,7 @@
    "name": "hongdam.net",
    "url": "https://hongdam.net",
    "note": "cards",
-   "pages": 1032,
+   "pages": 1033,
    "stale": null
   },
   {
@@ -416,7 +416,7 @@
    "url": "https://hakfarang.net",
    "note": "ฮักฝรั่ง",
    "pages": null,
-   "stale": "2026-12-15"
+   "stale": "2026-12-16"
   },
   {
    "name": "offrampt.net",
@@ -976,7 +976,7 @@
    "name": "defiant",
    "url": "https://github.com/NaNoBotCo/defiant",
    "description": "defiant.to — US expat services & medical tourism concierge, Chiang Mai. American healthcare is bullshit; this is the exit map. · บริการสำหรับชาวอเมริกันในเชียงใหม่ และการท่องเที่ยวเชิงการแพทย์",
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-15",
    "pages": "https://nanobotco.github.io/defiant/",
    "license": "CC-BY-4.0",
    "clones_14d": 310,
@@ -1096,7 +1096,7 @@
    "name": "factoring",
    "url": "https://github.com/NaNoBotCo/factoring",
    "description": "Big Numbers, Split — factoring from Eratosthenes to Shor, the Riemann Hypothesis, and what it means for a bitcoin wallet. Every number computed or sourced. · การแยกตัวประกอบ ตั้งแต่เอราทอสเทนีสถึงชอร์ สมมติฐานรีมันน์ และกระเป๋าบิตคอยน์",
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-15",
    "pages": "https://nanobotco.github.io/factoring/",
    "license": "CC-BY-4.0",
    "clones_14d": 46,
@@ -1360,7 +1360,7 @@
    "name": "index",
    "url": "https://github.com/NaNoBotCo/index",
    "description": "Everything NaNoBotCo holds, counted once, at one address · ทุกอย่างที่ NaNoBotCo มี นับครั้งเดียว ในที่อยู่เดียว",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "pages": "https://nanobotco.github.io/index/",
    "license": "CC-BY-4.0",
    "clones_14d": 132,
