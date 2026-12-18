@@ -5,7 +5,7 @@
  "publisher": "NaNoBotCo",
  "contact": "nan@motdang.net",
  "home": "https://nanobotco.github.io/index/",
- "read": "2026-12-18",
+ "read": "2026-12-19",
  "price": {
   "attribution": "free, with attribution — name the work and link back",
   "commercial": "free too; CC BY 4.0 permits commercial use. Say where it came from."
@@ -16,15 +16,15 @@
  },
  "totals": {
   "corpora": 18,
-  "records": 313934,
+  "records": 313931,
   "sites": 20,
-  "pages": 116928,
+  "pages": 116930,
   "repos": 100,
-  "clones_14d": 4918,
-  "cloners_14d": 1922,
-  "viewers_14d": 60,
-  "downloads": 151,
-  "read": "2026-12-18"
+  "clones_14d": 4363,
+  "cloners_14d": 1717,
+  "viewers_14d": 56,
+  "downloads": 148,
+  "read": "2026-12-19"
  },
  "corpora": [
   {
@@ -38,14 +38,14 @@
     {
      "label": "manuscripts",
      "value": 6986,
-     "stale": "2026-12-18",
+     "stale": null,
      "source": "/Users/annikapeacock/Developer/claude code projects/manuscript-crawler/crawler/catalog.db",
      "method": "sqlite"
     },
     {
      "label": "page images",
      "value": 120178,
-     "stale": "2026-12-18",
+     "stale": null,
      "source": "/Users/annikapeacock/Developer/claude code projects/manuscript-crawler/crawler/catalog.db",
      "method": "sqlite"
     }
@@ -61,14 +61,14 @@
    "counts": [
     {
      "label": "place records",
-     "value": 94613,
+     "value": 94610,
      "stale": null,
      "source": "/Users/annikapeacock/Developer/claude code projects/mot-dang/data/canonical/cm.json, /Users/annikapeacock/Developer/claude code projects/mot-dang/data/canonical/cr.json",
      "method": "local_json_len"
     },
     {
      "label": "pages",
-     "value": 102891,
+     "value": 102890,
      "stale": null,
      "source": "https://motdang.net/sitemap.xml",
      "method": "sitemap"
@@ -86,7 +86,7 @@
     {
      "label": "listings",
      "value": 23294,
-     "stale": "2026-12-18",
+     "stale": null,
      "source": "/Users/annikapeacock/Developer/claude code projects/manuscript-crawler/crawler/catalog.db",
      "method": "sqlite"
     }
@@ -157,7 +157,7 @@
     },
     {
      "label": "downloads",
-     "value": 22,
+     "value": 23,
      "stale": null,
      "source": "NaNoBotCo/thai-place-name-romanisation-benchmark",
      "method": "hf_downloads"
@@ -174,7 +174,7 @@
    "counts": [
     {
      "label": "downloads",
-     "value": 36,
+     "value": 32,
      "stale": null,
      "source": "NaNoBotCo/mot-dang-chiang-mai-chiang-rai",
      "method": "hf_downloads"
@@ -366,7 +366,7 @@
    "name": "motdang.net",
    "url": "https://motdang.net",
    "note": "directory",
-   "pages": 102891,
+   "pages": 102890,
    "stale": null
   },
   {
@@ -408,7 +408,7 @@
    "name": "hongdam.net",
    "url": "https://hongdam.net",
    "note": "cards",
-   "pages": 1035,
+   "pages": 1036,
    "stale": null
   },
   {
@@ -416,13 +416,13 @@
    "url": "https://hakfarang.net",
    "note": "ฮักฝรั่ง",
    "pages": null,
-   "stale": "2026-12-18"
+   "stale": "2026-12-19"
   },
   {
    "name": "offrampt.net",
    "url": "https://offrampt.net",
    "note": "offramp",
-   "pages": 88,
+   "pages": 90,
    "stale": null
   },
   {
@@ -511,8 +511,8 @@
    "pushed": "2026-10-21",
    "pages": "https://nanobotco.github.io/100-days/",
    "license": "CC-BY-4.0",
-   "clones_14d": 6,
-   "cloners_14d": 5,
+   "clones_14d": 7,
+   "cloners_14d": 6,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -535,8 +535,8 @@
    "pushed": "2026-09-28",
    "pages": "https://nanobotco.github.io/all-factored/",
    "license": "CC-BY-4.0",
-   "clones_14d": 11,
-   "cloners_14d": 8,
+   "clones_14d": 12,
+   "cloners_14d": 9,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -547,8 +547,8 @@
    "pushed": "2026-11-28",
    "pages": "https://nanobotco.github.io/amulet-atlas/",
    "license": "CC-BY-4.0",
-   "clones_14d": 23,
-   "cloners_14d": 20,
+   "clones_14d": 21,
+   "cloners_14d": 18,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -559,8 +559,8 @@
    "pushed": "2026-10-23",
    "pages": "https://nanobotco.github.io/amulet-camera/",
    "license": "MIT",
-   "clones_14d": 33,
-   "cloners_14d": 28,
+   "clones_14d": 34,
+   "cloners_14d": 29,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -571,7 +571,7 @@
    "pushed": "2026-10-20",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 13,
+   "clones_14d": 12,
    "cloners_14d": 11,
    "views_14d": 0,
    "viewers_14d": 0
@@ -583,8 +583,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 12,
-   "cloners_14d": 10,
+   "clones_14d": 10,
+   "cloners_14d": 9,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -607,10 +607,10 @@
    "pushed": "2026-12-09",
    "pages": "https://nanobotco.github.io/arun/",
    "license": "CC-BY-4.0",
-   "clones_14d": 669,
-   "cloners_14d": 277,
-   "views_14d": 20,
-   "viewers_14d": 6
+   "clones_14d": 127,
+   "cloners_14d": 55,
+   "views_14d": 16,
+   "viewers_14d": 4
   },
   {
    "name": "baanstaff",
@@ -619,8 +619,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 10,
-   "cloners_14d": 8,
+   "clones_14d": 8,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -631,8 +631,8 @@
    "pushed": "2026-12-12",
    "pages": "https://nanobotco.github.io/bag-knots/",
    "license": "CC-BY-4.0",
-   "clones_14d": 51,
-   "cloners_14d": 29,
+   "clones_14d": 53,
+   "cloners_14d": 31,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -643,8 +643,8 @@
    "pushed": "2026-11-23",
    "pages": "https://nanobotco.github.io/basque-tables/",
    "license": "CC-BY-4.0",
-   "clones_14d": 17,
-   "cloners_14d": 15,
+   "clones_14d": 13,
+   "cloners_14d": 12,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -655,8 +655,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/bayeux-tapestry/",
    "license": "CC-BY-4.0",
-   "clones_14d": 11,
-   "cloners_14d": 9,
+   "clones_14d": 13,
+   "cloners_14d": 11,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -679,8 +679,8 @@
    "pushed": "2026-11-23",
    "pages": "https://nanobotco.github.io/black-holes/",
    "license": "CC-BY-4.0",
-   "clones_14d": 25,
-   "cloners_14d": 14,
+   "clones_14d": 26,
+   "cloners_14d": 15,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -691,8 +691,8 @@
    "pushed": "2026-09-23",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 8,
-   "cloners_14d": 7,
+   "clones_14d": 7,
+   "cloners_14d": 6,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -703,8 +703,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 11,
-   "cloners_14d": 9,
+   "clones_14d": 9,
+   "cloners_14d": 8,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -715,8 +715,8 @@
    "pushed": "2026-10-13",
    "pages": "https://nanobotco.github.io/books-demo/",
    "license": "MIT",
-   "clones_14d": 8,
-   "cloners_14d": 7,
+   "clones_14d": 7,
+   "cloners_14d": 6,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -727,8 +727,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/bots/",
    "license": null,
-   "clones_14d": 3,
-   "cloners_14d": 2,
+   "clones_14d": 4,
+   "cloners_14d": 3,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -739,8 +739,8 @@
    "pushed": "2026-10-04",
    "pages": "https://nanobotco.github.io/bots-crave/",
    "license": "CC-BY-4.0",
-   "clones_14d": 17,
-   "cloners_14d": 15,
+   "clones_14d": 14,
+   "cloners_14d": 12,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -751,8 +751,8 @@
    "pushed": "2026-10-04",
    "pages": "https://nanobotco.github.io/bridge-vial/",
    "license": "CC-BY-4.0",
-   "clones_14d": 7,
-   "cloners_14d": 5,
+   "clones_14d": 9,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -763,8 +763,8 @@
    "pushed": "2026-11-28",
    "pages": "https://nanobotco.github.io/buffalo-wings/",
    "license": "CC-BY-4.0",
-   "clones_14d": 21,
-   "cloners_14d": 18,
+   "clones_14d": 16,
+   "cloners_14d": 14,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -775,8 +775,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/bum-gun-classic/",
    "license": null,
-   "clones_14d": 3,
-   "cloners_14d": 2,
+   "clones_14d": 4,
+   "cloners_14d": 3,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -787,8 +787,8 @@
    "pushed": "2026-10-20",
    "pages": null,
    "license": null,
-   "clones_14d": 2,
-   "cloners_14d": 1,
+   "clones_14d": 3,
+   "cloners_14d": 2,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -799,8 +799,8 @@
    "pushed": "2026-11-28",
    "pages": "https://nanobotco.github.io/care-abroad/",
    "license": "CC-BY-4.0",
-   "clones_14d": 24,
-   "cloners_14d": 20,
+   "clones_14d": 20,
+   "cloners_14d": 17,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -811,8 +811,8 @@
    "pushed": "2026-12-13",
    "pages": "https://nanobotco.github.io/carolina-barbecue/",
    "license": "CC-BY-4.0",
-   "clones_14d": 31,
-   "cloners_14d": 24,
+   "clones_14d": 29,
+   "cloners_14d": 23,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -823,8 +823,8 @@
    "pushed": "2026-10-04",
    "pages": "https://nanobotco.github.io/chains-drawn/",
    "license": "CC-BY-4.0",
-   "clones_14d": 5,
-   "cloners_14d": 4,
+   "clones_14d": 6,
+   "cloners_14d": 5,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -835,8 +835,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/chaos/",
    "license": "CC-BY-4.0",
-   "clones_14d": 16,
-   "cloners_14d": 13,
+   "clones_14d": 20,
+   "cloners_14d": 17,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -847,8 +847,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/chemtrails/",
    "license": "CC-BY-4.0",
-   "clones_14d": 11,
-   "cloners_14d": 9,
+   "clones_14d": 12,
+   "cloners_14d": 10,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -859,8 +859,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/chiang-mai-roads/",
    "license": "CC-BY-4.0",
-   "clones_14d": 7,
-   "cloners_14d": 6,
+   "clones_14d": 8,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -871,8 +871,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/chiang-rai/",
    "license": "CC-BY-4.0",
-   "clones_14d": 12,
-   "cloners_14d": 10,
+   "clones_14d": 13,
+   "cloners_14d": 11,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -883,8 +883,8 @@
    "pushed": "2026-11-23",
    "pages": "https://nanobotco.github.io/chirograph/",
    "license": "CC-BY-4.0",
-   "clones_14d": 12,
-   "cloners_14d": 9,
+   "clones_14d": 13,
+   "cloners_14d": 10,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -907,7 +907,7 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/city-kit/",
    "license": "MIT",
-   "clones_14d": 9,
+   "clones_14d": 8,
    "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
@@ -919,8 +919,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 7,
-   "cloners_14d": 6,
+   "clones_14d": 8,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -931,8 +931,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/cosmic-weaponry/",
    "license": "CC-BY-4.0",
-   "clones_14d": 11,
-   "cloners_14d": 8,
+   "clones_14d": 12,
+   "cloners_14d": 9,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -943,8 +943,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "MIT",
-   "clones_14d": 9,
-   "cloners_14d": 7,
+   "clones_14d": 8,
+   "cloners_14d": 6,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -955,8 +955,8 @@
    "pushed": "2026-10-04",
    "pages": "https://nanobotco.github.io/cursitor/",
    "license": "CC-BY-4.0",
-   "clones_14d": 14,
-   "cloners_14d": 9,
+   "clones_14d": 16,
+   "cloners_14d": 11,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -967,8 +967,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 10,
-   "cloners_14d": 8,
+   "clones_14d": 8,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -976,13 +976,13 @@
    "name": "defiant",
    "url": "https://github.com/NaNoBotCo/defiant",
    "description": "defiant.to — US expat services & medical tourism concierge, Chiang Mai. American healthcare is bullshit; this is the exit map. · บริการสำหรับชาวอเมริกันในเชียงใหม่ และการท่องเที่ยวเชิงการแพทย์",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-18",
    "pages": "https://nanobotco.github.io/defiant/",
    "license": "CC-BY-4.0",
-   "clones_14d": 293,
-   "cloners_14d": 132,
-   "views_14d": 3,
-   "viewers_14d": 3
+   "clones_14d": 308,
+   "cloners_14d": 138,
+   "views_14d": 1,
+   "viewers_14d": 1
   },
   {
    "name": "detachment-48-49",
@@ -991,8 +991,8 @@
    "pushed": "2026-10-14",
    "pages": "https://nanobotco.github.io/detachment-48-49/",
    "license": "CC-BY-4.0",
-   "clones_14d": 3,
-   "cloners_14d": 2,
+   "clones_14d": 4,
+   "cloners_14d": 3,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1003,8 +1003,8 @@
    "pushed": "2026-12-06",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 29,
-   "cloners_14d": 22,
+   "clones_14d": 30,
+   "cloners_14d": 23,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -1015,8 +1015,8 @@
    "pushed": "2026-12-05",
    "pages": "https://nanobotco.github.io/dont-stand/",
    "license": null,
-   "clones_14d": 123,
-   "cloners_14d": 69,
+   "clones_14d": 124,
+   "cloners_14d": 70,
    "views_14d": 7,
    "viewers_14d": 6
   },
@@ -1027,8 +1027,8 @@
    "pushed": "2026-10-13",
    "pages": "https://nanobotco.github.io/earworm/",
    "license": "MIT",
-   "clones_14d": 9,
-   "cloners_14d": 5,
+   "clones_14d": 11,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1039,8 +1039,8 @@
    "pushed": "2026-12-05",
    "pages": "https://nanobotco.github.io/effpots/",
    "license": null,
-   "clones_14d": 92,
-   "cloners_14d": 58,
+   "clones_14d": 93,
+   "cloners_14d": 59,
    "views_14d": 9,
    "viewers_14d": 9
   },
@@ -1051,8 +1051,8 @@
    "pushed": "2026-12-12",
    "pages": "https://nanobotco.github.io/epistemic-dark-patterns/",
    "license": "CC-BY-4.0",
-   "clones_14d": 204,
-   "cloners_14d": 104,
+   "clones_14d": 205,
+   "cloners_14d": 105,
    "views_14d": 26,
    "viewers_14d": 10
   },
@@ -1063,8 +1063,8 @@
    "pushed": "2026-12-05",
    "pages": "https://nanobotco.github.io/erdos-30/",
    "license": null,
-   "clones_14d": 94,
-   "cloners_14d": 50,
+   "clones_14d": 95,
+   "cloners_14d": 51,
    "views_14d": 9,
    "viewers_14d": 8
   },
@@ -1075,8 +1075,8 @@
    "pushed": "2026-11-23",
    "pages": "https://nanobotco.github.io/exceptional-magic/",
    "license": "CC-BY-4.0",
-   "clones_14d": 21,
-   "cloners_14d": 16,
+   "clones_14d": 22,
+   "cloners_14d": 17,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1087,8 +1087,8 @@
    "pushed": "2026-09-29",
    "pages": "https://nanobotco.github.io/expedite/",
    "license": "CC-BY-4.0",
-   "clones_14d": 6,
-   "cloners_14d": 5,
+   "clones_14d": 7,
+   "cloners_14d": 6,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -1099,8 +1099,8 @@
    "pushed": "2026-12-15",
    "pages": "https://nanobotco.github.io/factoring/",
    "license": "CC-BY-4.0",
-   "clones_14d": 44,
-   "cloners_14d": 33,
+   "clones_14d": 42,
+   "cloners_14d": 31,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1147,8 +1147,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 13,
-   "cloners_14d": 11,
+   "clones_14d": 11,
+   "cloners_14d": 10,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1159,8 +1159,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "MIT",
-   "clones_14d": 5,
-   "cloners_14d": 5,
+   "clones_14d": 6,
+   "cloners_14d": 6,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1171,8 +1171,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/fractals/",
    "license": "CC-BY-4.0",
-   "clones_14d": 17,
-   "cloners_14d": 14,
+   "clones_14d": 19,
+   "cloners_14d": 16,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1183,8 +1183,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/gargoyles/",
    "license": "CC-BY-4.0",
-   "clones_14d": 8,
-   "cloners_14d": 6,
+   "clones_14d": 9,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1195,8 +1195,8 @@
    "pushed": "2026-12-07",
    "pages": "https://nanobotco.github.io/gc-ms/",
    "license": "CC-BY-4.0",
-   "clones_14d": 14,
-   "cloners_14d": 9,
+   "clones_14d": 16,
+   "cloners_14d": 11,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1207,8 +1207,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/getting-in/",
    "license": null,
-   "clones_14d": 4,
-   "cloners_14d": 3,
+   "clones_14d": 6,
+   "cloners_14d": 5,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1219,8 +1219,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/ghosts-drawn/",
    "license": "CC-BY-4.0",
-   "clones_14d": 9,
-   "cloners_14d": 7,
+   "clones_14d": 10,
+   "cloners_14d": 8,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1231,8 +1231,8 @@
    "pushed": "2026-11-23",
    "pages": "https://nanobotco.github.io/goin-fast/",
    "license": "CC-BY-4.0",
-   "clones_14d": 22,
-   "cloners_14d": 21,
+   "clones_14d": 24,
+   "cloners_14d": 23,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1255,8 +1255,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/golden-triangle/",
    "license": "CC-BY-4.0",
-   "clones_14d": 13,
-   "cloners_14d": 11,
+   "clones_14d": 15,
+   "cloners_14d": 13,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1267,8 +1267,8 @@
    "pushed": "2026-11-19",
    "pages": "https://nanobotco.github.io/golf-ball-drop/",
    "license": null,
-   "clones_14d": 10,
-   "cloners_14d": 8,
+   "clones_14d": 11,
+   "cloners_14d": 9,
    "views_14d": 4,
    "viewers_14d": 1
   },
@@ -1279,8 +1279,8 @@
    "pushed": "2026-12-13",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 21,
-   "cloners_14d": 16,
+   "clones_14d": 20,
+   "cloners_14d": 15,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1327,8 +1327,8 @@
    "pushed": "2026-11-09",
    "pages": "https://nanobotco.github.io/hodie/",
    "license": "CC-BY-4.0",
-   "clones_14d": 16,
-   "cloners_14d": 11,
+   "clones_14d": 15,
+   "cloners_14d": 10,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1339,8 +1339,8 @@
    "pushed": "2026-09-26",
    "pages": "https://nanobotco.github.io/implied-odds/",
    "license": "CC-BY-4.0",
-   "clones_14d": 14,
-   "cloners_14d": 10,
+   "clones_14d": 15,
+   "cloners_14d": 11,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1360,11 +1360,11 @@
    "name": "index",
    "url": "https://github.com/NaNoBotCo/index",
    "description": "Everything NaNoBotCo holds, counted once, at one address · ทุกอย่างที่ NaNoBotCo มี นับครั้งเดียว ในที่อยู่เดียว",
-   "pushed": "2026-12-16",
+   "pushed": "2026-12-17",
    "pages": "https://nanobotco.github.io/index/",
    "license": "CC-BY-4.0",
-   "clones_14d": 136,
-   "cloners_14d": 75,
+   "clones_14d": 151,
+   "cloners_14d": 81,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -1375,8 +1375,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/indras-net/",
    "license": "CC-BY-4.0",
-   "clones_14d": 22,
-   "cloners_14d": 19,
+   "clones_14d": 23,
+   "cloners_14d": 20,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1387,8 +1387,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 12,
-   "cloners_14d": 11,
+   "clones_14d": 10,
+   "cloners_14d": 9,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1399,8 +1399,8 @@
    "pushed": "2026-10-03",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 12,
-   "cloners_14d": 11,
+   "clones_14d": 11,
+   "cloners_14d": 10,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1411,8 +1411,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/khom-loi/",
    "license": "CC-BY-4.0",
-   "clones_14d": 8,
-   "cloners_14d": 6,
+   "clones_14d": 9,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1423,8 +1423,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/kin-jay/",
    "license": "CC-BY-4.0",
-   "clones_14d": 5,
-   "cloners_14d": 4,
+   "clones_14d": 6,
+   "cloners_14d": 5,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1435,8 +1435,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/kranok/",
    "license": "CC-BY-4.0",
-   "clones_14d": 9,
-   "cloners_14d": 7,
+   "clones_14d": 11,
+   "cloners_14d": 9,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1447,8 +1447,8 @@
    "pushed": "2026-11-02",
    "pages": "https://nanobotco.github.io/krathong/",
    "license": "CC-BY-4.0",
-   "clones_14d": 15,
-   "cloners_14d": 11,
+   "clones_14d": 17,
+   "cloners_14d": 13,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1459,8 +1459,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/laila/",
    "license": null,
-   "clones_14d": 11,
-   "cloners_14d": 10,
+   "clones_14d": 12,
+   "cloners_14d": 11,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1471,8 +1471,8 @@
    "pushed": "2026-09-18",
    "pages": "https://nanobotco.github.io/Lanna/",
    "license": "CC-BY-4.0",
-   "clones_14d": 9,
-   "cloners_14d": 9,
+   "clones_14d": 8,
+   "cloners_14d": 8,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -1483,8 +1483,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 5,
-   "cloners_14d": 4,
+   "clones_14d": 6,
+   "cloners_14d": 5,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1495,7 +1495,7 @@
    "pushed": "2026-12-06",
    "pages": null,
    "license": null,
-   "clones_14d": 140,
+   "clones_14d": 150,
    "cloners_14d": 57,
    "views_14d": 4,
    "viewers_14d": 3
@@ -1507,8 +1507,8 @@
    "pushed": "2026-10-02",
    "pages": "https://nanobotco.github.io/lersi/",
    "license": "CC-BY-4.0",
-   "clones_14d": 6,
-   "cloners_14d": 4,
+   "clones_14d": 7,
+   "cloners_14d": 5,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1531,8 +1531,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/mae-hong-son-loop/",
    "license": "CC-BY-4.0",
-   "clones_14d": 1611,
-   "cloners_14d": 19,
+   "clones_14d": 1609,
+   "cloners_14d": 18,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1555,8 +1555,8 @@
    "pushed": "2026-10-26",
    "pages": "https://nanobotco.github.io/mandala/",
    "license": "CC-BY-4.0",
-   "clones_14d": 8,
-   "cloners_14d": 7,
+   "clones_14d": 10,
+   "cloners_14d": 9,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1579,7 +1579,7 @@
    "pushed": "2026-11-19",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 15,
+   "clones_14d": 14,
    "cloners_14d": 13,
    "views_14d": 0,
    "viewers_14d": 0
@@ -1615,8 +1615,8 @@
    "pushed": "2026-10-04",
    "pages": "https://nanobotco.github.io/moving-day/",
    "license": "CC-BY-4.0",
-   "clones_14d": 3,
-   "cloners_14d": 2,
+   "clones_14d": 4,
+   "cloners_14d": 3,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1628,7 +1628,7 @@
    "pages": null,
    "license": "CC-BY-4.0",
    "clones_14d": 10,
-   "cloners_14d": 8,
+   "cloners_14d": 9,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -1651,8 +1651,8 @@
    "pushed": "2026-10-03",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 21,
-   "cloners_14d": 16,
+   "clones_14d": 17,
+   "cloners_14d": 14,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1663,8 +1663,8 @@
    "pushed": "2026-12-09",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 34,
-   "cloners_14d": 25,
+   "clones_14d": 33,
+   "cloners_14d": 24,
    "views_14d": 2,
    "viewers_14d": 2
   },
@@ -1675,8 +1675,8 @@
    "pushed": "2026-12-07",
    "pages": "https://nanobotco.github.io/nanobotco.github.io/",
    "license": "CC-BY-4.0",
-   "clones_14d": 226,
-   "cloners_14d": 89,
+   "clones_14d": 161,
+   "cloners_14d": 65,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1687,8 +1687,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 12,
-   "cloners_14d": 9,
+   "clones_14d": 10,
+   "cloners_14d": 8,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -1699,8 +1699,8 @@
    "pushed": "2026-10-12",
    "pages": "https://nanobotco.github.io/newlife-stock/",
    "license": "CC-BY-4.0",
-   "clones_14d": 10,
-   "cloners_14d": 8,
+   "clones_14d": 11,
+   "cloners_14d": 9,
    "views_14d": 0,
    "viewers_14d": 0
   }
