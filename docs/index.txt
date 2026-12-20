@@ -1,11 +1,11 @@
 THE INDEX
 Everything NaNoBotCo holds, counted once, at one address.
-Counted 2026-12-20 · Peacock, Nan · nan@motdang.net
+Counted 2026-12-21 · Peacock, Nan · nan@motdang.net
 ==============================================================================
 
 TOTALS
-  corpora 18 · records 313,936 · sites 20 · pages 116,931 · repositories 100
-  fourteen days: 4,320 clones by 1,589 machines · 72 human viewers · dataset downloads 139
+  corpora 18 · records 313,937 · sites 20 · pages 116,935 · repositories 100
+  fourteen days: 3,762 clones by 1,262 machines · 43 human viewers · dataset downloads 141
 
 PRICE
   attribution: free, with attribution — name the work and link back
@@ -22,7 +22,7 @@ CORPORA
 
   Mot Dang
     Thai-first city directory for Chiang Mai and Chiang Rai: places, hours, phones, pins, shelves and answer pages
-    94,615 place records · 102,890 pages
+    94,616 place records · 102,892 pages
     https://motdang.net/
     provenance: record-level sources on every place; field-level provenance in the Hugging Face export
     licence: CC BY 4.0 · DOI: none yet
@@ -36,7 +36,7 @@ CORPORA
 
   Thai trade words, Chiang Mai
     signage compounds and trade terms with glosses and readings, plus administrative names
-    2,185 rows · 35 downloads
+    2,185 rows · 37 downloads
     https://huggingface.co/datasets/NaNoBotCo/thai-trade-words-chiang-mai
     provenance: read from signage and registers; every term glossed and read
     licence: CC BY 4.0 · DOI: none yet
@@ -50,14 +50,14 @@ CORPORA
 
   Thai place-name romanisation benchmark
     place-name words scored twice by translit.py, with the lexicon and by rules alone
-    153,948 rows · 22 downloads
+    153,948 rows · 23 downloads
     https://huggingface.co/datasets/NaNoBotCo/thai-place-name-romanisation-benchmark
     provenance: words from the Mot Dang register; scores from the published tool
     licence: CC BY 4.0 · DOI: none yet
 
   Mot Dang export, Chiang Mai and Chiang Rai
     the directory as a dataset, with provenance, fields stated and fields derived on each row
-    32 downloads
+    31 downloads
     https://huggingface.co/datasets/NaNoBotCo/mot-dang-chiang-mai-chiang-rai
     provenance: per-field provenance table on most rows
     licence: CC BY 4.0 · DOI: none yet
@@ -141,13 +141,13 @@ CORPORA
 
 SITES
 ------------------------------------------------------------------------------
-  motdang.net                 102,890 pages   directory   https://motdang.net
+  motdang.net                 102,892 pages   directory   https://motdang.net
   ask.motdang.net                   1 pages   reader assistant   https://ask.motdang.net
   ai.motdang.net                    1 pages   white-label-ai, seats   https://ai.motdang.net
   demo.motdang.net                  1 pages   white-label-ai, guest demo   https://demo.motdang.net
   wichaa.net                    9,921 pages   the hub   https://wichaa.net
   defiant.to                      133 pages   the company   https://defiant.to
-  hongdam.net                   1,037 pages   cards   https://hongdam.net
+  hongdam.net                   1,039 pages   cards   https://hongdam.net
   hakfarang.net                     — pages   ฮักฝรั่ง   https://hakfarang.net
   offrampt.net                     90 pages   offramp   https://offrampt.net
   nanobotco.github.io             951 pages   portal and the HODIE ledger   https://nanobotco.github.io
@@ -164,106 +164,106 @@ SITES
 
 REPOSITORIES — fourteen days of traffic
 ------------------------------------------------------------------------------
-  100-days                             5 machines ·     6 clones ·   0 viewers · CC-BY-4.0
-  acr-hud                              6 machines ·     8 clones ·   1 viewers · NOASSERTION
-  all-factored                         6 machines ·     7 clones ·   0 viewers · CC-BY-4.0
-  amulet-atlas                        14 machines ·    16 clones ·   0 viewers · CC-BY-4.0
-  amulet-camera                        7 machines ·     8 clones ·   1 viewers · MIT
-  amulet-essentials                   12 machines ·    13 clones ·   0 viewers · CC-BY-4.0
-  amulet-market-api                   10 machines ·    11 clones ·   1 viewers · CC-BY-4.0
-  amulet-reference                     9 machines ·    10 clones ·   0 viewers · CC-BY-4.0
-  arun                                42 machines ·   109 clones ·   4 viewers · CC-BY-4.0
-  baanstaff                            9 machines ·    10 clones ·   0 viewers · CC-BY-4.0
-  bag-knots                           32 machines ·    54 clones ·   0 viewers · CC-BY-4.0
-  basque-tables                       10 machines ·    11 clones ·   0 viewers · CC-BY-4.0
-  bayeux-tapestry                     11 machines ·    13 clones ·   0 viewers · CC-BY-4.0
-  birds-chiang-mai                    10 machines ·    13 clones ·   0 viewers · CC-BY-4.0
-  black-holes                         13 machines ·    16 clones ·   0 viewers · CC-BY-4.0
-  blinking-twelve                      6 machines ·     7 clones ·   0 viewers · CC-BY-4.0
-  blinky-fidget                        9 machines ·    10 clones ·   0 viewers · CC-BY-4.0
-  books-demo                           6 machines ·     7 clones ·   2 viewers · MIT
-  bots                                 3 machines ·     4 clones ·   1 viewers · —
-  bots-crave                           7 machines ·     8 clones ·   0 viewers · CC-BY-4.0
-  bridge-vial                          6 machines ·     8 clones ·   0 viewers · CC-BY-4.0
-  buffalo-wings                       14 machines ·    16 clones ·   0 viewers · CC-BY-4.0
-  bum-gun-classic                      3 machines ·     4 clones ·   1 viewers · —
-  cards                                4 machines ·     5 clones ·   1 viewers · —
-  care-abroad                         17 machines ·    20 clones ·   0 viewers · CC-BY-4.0
-  carolina-barbecue                   22 machines ·    28 clones ·   0 viewers · CC-BY-4.0
-  chains-drawn                         5 machines ·     6 clones ·   0 viewers · CC-BY-4.0
-  chaos                               12 machines ·    15 clones ·   0 viewers · CC-BY-4.0
-  chemtrails                           7 machines ·     8 clones ·   0 viewers · CC-BY-4.0
-  chiang-mai-roads                     7 machines ·     8 clones ·   0 viewers · CC-BY-4.0
-  chiang-rai                          10 machines ·    11 clones ·   0 viewers · CC-BY-4.0
-  chirograph                           6 machines ·     8 clones ·   0 viewers · CC-BY-4.0
-  chronos                              7 machines ·     9 clones ·   0 viewers · MIT
-  city-kit                             5 machines ·     6 clones ·   1 viewers · MIT
-  cm-womens-health                     8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
-  cosmic-weaponry                      8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
-  coucal-clock                         6 machines ·     8 clones ·   1 viewers · MIT
-  cursitor                             9 machines ·    10 clones ·   0 viewers · CC-BY-4.0
-  dead-mans-switch                     7 machines ·     8 clones ·   0 viewers · CC-BY-4.0
-  defiant                            136 machines ·   432 clones ·   1 viewers · CC-BY-4.0
-  detachment-48-49                     3 machines ·     4 clones ·   1 viewers · CC-BY-4.0
-  dharma-bots                         21 machines ·    28 clones ·   1 viewers · CC-BY-4.0
-  dont-stand                          71 machines ·   125 clones ·   7 viewers · —
-  earworm                              5 machines ·     6 clones ·   0 viewers · MIT
-  effpots                             61 machines ·    95 clones ·  10 viewers · —
+  100-days                             3 machines ·     3 clones ·   0 viewers · CC-BY-4.0
+  acr-hud                              6 machines ·     7 clones ·   1 viewers · NOASSERTION
+  all-factored                         5 machines ·     5 clones ·   0 viewers · CC-BY-4.0
+  amulet-atlas                        11 machines ·    12 clones ·   0 viewers · CC-BY-4.0
+  amulet-camera                        2 machines ·     2 clones ·   1 viewers · MIT
+  amulet-essentials                    9 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  amulet-market-api                   10 machines ·    10 clones ·   1 viewers · CC-BY-4.0
+  amulet-reference                     7 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  arun                                38 machines ·   103 clones ·   4 viewers · CC-BY-4.0
+  baanstaff                            7 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  bag-knots                           30 machines ·    51 clones ·   0 viewers · CC-BY-4.0
+  basque-tables                        8 machines ·     8 clones ·   0 viewers · CC-BY-4.0
+  bayeux-tapestry                      9 machines ·    10 clones ·   0 viewers · CC-BY-4.0
+  birds-chiang-mai                     8 machines ·    10 clones ·   0 viewers · CC-BY-4.0
+  black-holes                         12 machines ·    14 clones ·   0 viewers · CC-BY-4.0
+  blinking-twelve                      5 machines ·     5 clones ·   0 viewers · CC-BY-4.0
+  blinky-fidget                        6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  books-demo                           4 machines ·     4 clones ·   1 viewers · MIT
+  bots                                 2 machines ·     2 clones ·   1 viewers · —
+  bots-crave                           7 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  bridge-vial                          5 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  buffalo-wings                       11 machines ·    12 clones ·   0 viewers · CC-BY-4.0
+  bum-gun-classic                      2 machines ·     2 clones ·   1 viewers · —
+  cards                                3 machines ·     3 clones ·   1 viewers · —
+  care-abroad                         11 machines ·    12 clones ·   0 viewers · CC-BY-4.0
+  carolina-barbecue                   20 machines ·    25 clones ·   0 viewers · CC-BY-4.0
+  chains-drawn                         3 machines ·     3 clones ·   0 viewers · CC-BY-4.0
+  chaos                               10 machines ·    11 clones ·   0 viewers · CC-BY-4.0
+  chemtrails                           6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  chiang-mai-roads                     5 machines ·     5 clones ·   0 viewers · CC-BY-4.0
+  chiang-rai                           6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  chirograph                           6 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  chronos                              6 machines ·     7 clones ·   0 viewers · MIT
+  city-kit                             5 machines ·     5 clones ·   1 viewers · MIT
+  cm-womens-health                     6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  cosmic-weaponry                      6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  coucal-clock                         7 machines ·     8 clones ·   1 viewers · MIT
+  cursitor                             7 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  dead-mans-switch                     5 machines ·     5 clones ·   0 viewers · CC-BY-4.0
+  defiant                            132 machines ·   422 clones ·   1 viewers · CC-BY-4.0
+  detachment-48-49                     2 machines ·     2 clones ·   1 viewers · CC-BY-4.0
+  dharma-bots                         18 machines ·    22 clones ·   1 viewers · CC-BY-4.0
+  dont-stand                          25 machines ·    35 clones ·   1 viewers · —
+  earworm                              4 machines ·     4 clones ·   0 viewers · MIT
+  effpots                             13 machines ·    13 clones ·   1 viewers · —
   epistemic-dark-patterns            108 machines ·   208 clones ·  10 viewers · CC-BY-4.0
-  erdos-30                            52 machines ·    96 clones ·   9 viewers · —
-  exceptional-magic                   13 machines ·    17 clones ·   0 viewers · CC-BY-4.0
-  expedite                             6 machines ·     7 clones ·   1 viewers · CC-BY-4.0
-  factoring                           26 machines ·    37 clones ·   0 viewers · CC-BY-4.0
-  feed-detox                           6 machines ·     7 clones ·   0 viewers · CC-BY-4.0
-  ferc-plan                            5 machines ·     7 clones ·   1 viewers · —
-  field                               10 machines ·    11 clones ·   1 viewers · MIT
-  flighthelper                        11 machines ·    13 clones ·   0 viewers · CC-BY-4.0
-  food-pantry                          6 machines ·     6 clones ·   0 viewers · MIT
-  fractals                             9 machines ·    10 clones ·   0 viewers · CC-BY-4.0
-  gargoyles                            6 machines ·     8 clones ·   0 viewers · CC-BY-4.0
-  gc-ms                               12 machines ·    17 clones ·   0 viewers · CC-BY-4.0
-  getting-in                           5 machines ·     6 clones ·   1 viewers · —
-  ghosts-drawn                         8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
-  goin-fast                           14 machines ·    15 clones ·   0 viewers · CC-BY-4.0
-  golden-gate                          9 machines ·    11 clones ·   0 viewers · CC-BY-4.0
-  golden-triangle                     12 machines ·    13 clones ·   0 viewers · CC-BY-4.0
-  golf-ball-drop                       7 machines ·     9 clones ·   2 viewers · —
-  hak-farang                          15 machines ·    20 clones ·   0 viewers · CC-BY-4.0
-  hand-poke                            8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
-  hedgehog-fox                         7 machines ·    10 clones ·   0 viewers · CC-BY-4.0
-  hired-burglars                       7 machines ·    10 clones ·   0 viewers · CC-BY-4.0
-  hodie                                8 machines ·    13 clones ·   0 viewers · CC-BY-4.0
-  implied-odds                         5 machines ·     6 clones ·   0 viewers · CC-BY-4.0
-  impossible                           4 machines ·     5 clones ·   0 viewers · CC-BY-4.0
-  index                               78 machines ·   153 clones ·   1 viewers · CC-BY-4.0
-  indras-net                           6 machines ·     7 clones ·   0 viewers · CC-BY-4.0
-  jovilabe                             9 machines ·    10 clones ·   0 viewers · CC-BY-4.0
-  kali-yantra                         10 machines ·    11 clones ·   0 viewers · CC-BY-4.0
-  khom-loi                             7 machines ·     8 clones ·   0 viewers · CC-BY-4.0
-  kin-jay                              5 machines ·     6 clones ·   0 viewers · CC-BY-4.0
-  kranok                              10 machines ·    11 clones ·   0 viewers · CC-BY-4.0
-  krathong                            12 machines ·    14 clones ·   0 viewers · CC-BY-4.0
-  laila                                7 machines ·     8 clones ·   1 viewers · —
-  Lanna                                9 machines ·     9 clones ·   1 viewers · CC-BY-4.0
-  lanna-almanac                        5 machines ·     6 clones ·   0 viewers · CC-BY-4.0
-  ledger-witnesses                    58 machines ·   159 clones ·   4 viewers · —
-  lersi                                5 machines ·     7 clones ·   0 viewers · CC-BY-4.0
-  machine-aquarium                    87 machines ·   178 clones ·   1 viewers · —
-  mae-hong-son-loop                   18 machines · 1,609 clones ·   0 viewers · CC-BY-4.0
-  magnets                              6 machines ·     8 clones ·   1 viewers · CC-BY-4.0
-  mandala                              8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
-  manuscript-transcribe                8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
-  manuscript-wiki                     11 machines ·    12 clones ·   0 viewers · CC-BY-4.0
-  moat-game                           13 machines ·    14 clones ·   1 viewers · CC-BY-4.0
-  moat-stardew                         8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
-  moving-day                           3 machines ·     4 clones ·   0 viewers · CC-BY-4.0
-  muak-yant-site                       9 machines ·    10 clones ·   0 viewers · CC-BY-4.0
-  muay-thai                           11 machines ·    12 clones ·   0 viewers · CC-BY-4.0
-  mueang-map                          13 machines ·    16 clones ·   0 viewers · CC-BY-4.0
-  NaNoBotCo                           25 machines ·    34 clones ·   2 viewers · CC-BY-4.0
-  nanobotco.github.io                 67 machines ·   162 clones ·   0 viewers · CC-BY-4.0
-  neurovizr-decoded                    8 machines ·    10 clones ·   1 viewers · CC-BY-4.0
-  newlife-stock                        7 machines ·     8 clones ·   0 viewers · CC-BY-4.0
+  erdos-30                            18 machines ·    25 clones ·   1 viewers · —
+  exceptional-magic                   13 machines ·    16 clones ·   0 viewers · CC-BY-4.0
+  expedite                             5 machines ·     5 clones ·   1 viewers · CC-BY-4.0
+  factoring                           24 machines ·    33 clones ·   0 viewers · CC-BY-4.0
+  feed-detox                           4 machines ·     4 clones ·   0 viewers · CC-BY-4.0
+  ferc-plan                            2 machines ·     2 clones ·   1 viewers · —
+  field                                6 machines ·     6 clones ·   1 viewers · MIT
+  flighthelper                         8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  food-pantry                          5 machines ·     5 clones ·   0 viewers · MIT
+  fractals                             9 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  gargoyles                            3 machines ·     3 clones ·   0 viewers · CC-BY-4.0
+  gc-ms                               11 machines ·    15 clones ·   0 viewers · CC-BY-4.0
+  getting-in                           2 machines ·     2 clones ·   1 viewers · —
+  ghosts-drawn                         6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  goin-fast                           11 machines ·    11 clones ·   0 viewers · CC-BY-4.0
+  golden-gate                          6 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  golden-triangle                      6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  golf-ball-drop                       5 machines ·     5 clones ·   2 viewers · —
+  hak-farang                          15 machines ·    19 clones ·   0 viewers · CC-BY-4.0
+  hand-poke                            6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  hedgehog-fox                         7 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  hired-burglars                       5 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  hodie                                6 machines ·    10 clones ·   0 viewers · CC-BY-4.0
+  implied-odds                         5 machines ·     5 clones ·   0 viewers · CC-BY-4.0
+  impossible                           3 machines ·     3 clones ·   0 viewers · CC-BY-4.0
+  index                               87 machines ·   176 clones ·   1 viewers · CC-BY-4.0
+  indras-net                           5 machines ·     5 clones ·   0 viewers · CC-BY-4.0
+  jovilabe                             6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  kali-yantra                          8 machines ·     8 clones ·   0 viewers · CC-BY-4.0
+  khom-loi                             4 machines ·     4 clones ·   0 viewers · CC-BY-4.0
+  kin-jay                              2 machines ·     2 clones ·   0 viewers · CC-BY-4.0
+  kranok                               7 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  krathong                             8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  laila                                7 machines ·     7 clones ·   1 viewers · —
+  Lanna                                8 machines ·     8 clones ·   0 viewers · CC-BY-4.0
+  lanna-almanac                        4 machines ·     4 clones ·   0 viewers · CC-BY-4.0
+  ledger-witnesses                    23 machines ·    97 clones ·   1 viewers · —
+  lersi                                5 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  machine-aquarium                    88 machines ·   179 clones ·   1 viewers · —
+  mae-hong-son-loop                   13 machines · 1,603 clones ·   0 viewers · CC-BY-4.0
+  magnets                              7 machines ·     8 clones ·   1 viewers · CC-BY-4.0
+  mandala                              7 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  manuscript-transcribe                6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  manuscript-wiki                     10 machines ·    10 clones ·   0 viewers · CC-BY-4.0
+  moat-game                           10 machines ·    10 clones ·   0 viewers · CC-BY-4.0
+  moat-stardew                         7 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  moving-day                           2 machines ·     2 clones ·   0 viewers · CC-BY-4.0
+  muak-yant-site                       7 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  muay-thai                            8 machines ·     8 clones ·   0 viewers · CC-BY-4.0
+  mueang-map                          11 machines ·    12 clones ·   0 viewers · CC-BY-4.0
+  NaNoBotCo                           23 machines ·    31 clones ·   2 viewers · CC-BY-4.0
+  nanobotco.github.io                 66 machines ·   161 clones ·   0 viewers · CC-BY-4.0
+  neurovizr-decoded                    5 machines ·     6 clones ·   1 viewers · CC-BY-4.0
+  newlife-stock                        6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
 
 ==============================================================================
 Machine copies: https://nanobotco.github.io/index/assets.json · https://nanobotco.github.io/index/catalog.jsonld · https://nanobotco.github.io/index/llms.txt
