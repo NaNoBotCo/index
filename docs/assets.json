@@ -5,7 +5,7 @@
  "publisher": "NaNoBotCo",
  "contact": "nan@motdang.net",
  "home": "https://nanobotco.github.io/index/",
- "read": "2026-12-24",
+ "read": "2026-12-25",
  "price": {
   "attribution": "free, with attribution — name the work and link back",
   "commercial": "free too; CC BY 4.0 permits commercial use. Say where it came from."
@@ -16,15 +16,15 @@
  },
  "totals": {
   "corpora": 18,
-  "records": 318985,
+  "records": 319354,
   "sites": 20,
-  "pages": 116943,
-  "repos": 147,
-  "clones_14d": 14861,
-  "cloners_14d": 3458,
+  "pages": 121346,
+  "repos": 148,
+  "clones_14d": 14910,
+  "cloners_14d": 3482,
   "viewers_14d": 46,
-  "downloads": 126,
-  "read": "2026-12-24"
+  "downloads": 156,
+  "read": "2026-12-25"
  },
  "corpora": [
   {
@@ -68,7 +68,7 @@
     },
     {
      "label": "pages",
-     "value": 102892,
+     "value": 107295,
      "stale": null,
      "source": "https://motdang.net/sitemap.xml",
      "method": "sitemap"
@@ -102,14 +102,14 @@
    "counts": [
     {
      "label": "rows",
-     "value": 2185,
+     "value": 2311,
      "stale": null,
      "source": "NaNoBotCo/thai-trade-words-chiang-mai",
      "method": "hf_rows"
     },
     {
      "label": "downloads",
-     "value": 29,
+     "value": 39,
      "stale": null,
      "source": "NaNoBotCo/thai-trade-words-chiang-mai",
      "method": "hf_downloads"
@@ -126,14 +126,14 @@
    "counts": [
     {
      "label": "rows",
-     "value": 694,
+     "value": 937,
      "stale": null,
      "source": "NaNoBotCo/thai-rtgs-romanisation-lexicon",
      "method": "hf_rows"
     },
     {
      "label": "downloads",
-     "value": 48,
+     "value": 51,
      "stale": null,
      "source": "NaNoBotCo/thai-rtgs-romanisation-lexicon",
      "method": "hf_downloads"
@@ -157,7 +157,7 @@
     },
     {
      "label": "downloads",
-     "value": 23,
+     "value": 30,
      "stale": null,
      "source": "NaNoBotCo/thai-place-name-romanisation-benchmark",
      "method": "hf_downloads"
@@ -174,7 +174,7 @@
    "counts": [
     {
      "label": "downloads",
-     "value": 26,
+     "value": 36,
      "stale": null,
      "source": "NaNoBotCo/mot-dang-chiang-mai-chiang-rai",
      "method": "hf_downloads"
@@ -366,7 +366,7 @@
    "name": "motdang.net",
    "url": "https://motdang.net",
    "note": "directory",
-   "pages": 102892,
+   "pages": 107295,
    "stale": null
   },
   {
@@ -416,7 +416,7 @@
    "url": "https://hakfarang.net",
    "note": "ฮักฝรั่ง",
    "pages": null,
-   "stale": "2026-12-24"
+   "stale": "2026-12-25"
   },
   {
    "name": "offrampt.net",
@@ -511,8 +511,8 @@
    "pushed": "2026-10-21",
    "pages": "https://nanobotco.github.io/100-days/",
    "license": "CC-BY-4.0",
-   "clones_14d": 6,
-   "cloners_14d": 6,
+   "clones_14d": 7,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -907,8 +907,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/city-kit/",
    "license": "MIT",
-   "clones_14d": 5,
-   "cloners_14d": 5,
+   "clones_14d": 6,
+   "cloners_14d": 6,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -976,7 +976,7 @@
    "name": "defiant",
    "url": "https://github.com/NaNoBotCo/defiant",
    "description": "defiant.to — US expat services & medical tourism concierge, Chiang Mai. American healthcare is bullshit; this is the exit map. · บริการสำหรับชาวอเมริกันในเชียงใหม่ และการท่องเที่ยวเชิงการแพทย์",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/defiant/",
    "license": "CC-BY-4.0",
    "clones_14d": 440,
@@ -1132,7 +1132,7 @@
    "name": "field",
    "url": "https://github.com/NaNoBotCo/field",
    "description": "ภาคสนาม · Field — street-level capture for Mot Dang: 360° frames from a motorbike, signs read, places added to the map. Photos + data CC BY 4.0.",
-   "pushed": "2026-10-20",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/field/",
    "license": "MIT",
    "clones_14d": 2595,
@@ -1360,7 +1360,7 @@
    "name": "index",
    "url": "https://github.com/NaNoBotCo/index",
    "description": "Everything NaNoBotCo holds, counted once, at one address · ทุกอย่างที่ NaNoBotCo มี นับครั้งเดียว ในที่อยู่เดียว",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/index/",
    "license": "CC-BY-4.0",
    "clones_14d": 202,
@@ -1399,8 +1399,8 @@
    "pushed": "2026-10-03",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 14,
-   "cloners_14d": 13,
+   "clones_14d": 15,
+   "cloners_14d": 14,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1411,8 +1411,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/khom-loi/",
    "license": "CC-BY-4.0",
-   "clones_14d": 6,
-   "cloners_14d": 6,
+   "clones_14d": 7,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1471,8 +1471,8 @@
    "pushed": "2026-09-18",
    "pages": "https://nanobotco.github.io/Lanna/",
    "license": "CC-BY-4.0",
-   "clones_14d": 9,
-   "cloners_14d": 9,
+   "clones_14d": 10,
+   "cloners_14d": 10,
    "views_14d": 5,
    "viewers_14d": 1
   },
@@ -1483,8 +1483,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 6,
-   "cloners_14d": 6,
+   "clones_14d": 7,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1627,8 +1627,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 10,
-   "cloners_14d": 9,
+   "clones_14d": 11,
+   "cloners_14d": 10,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1660,7 +1660,7 @@
    "name": "NaNoBotCo",
    "url": "https://github.com/NaNoBotCo/NaNoBotCo",
    "description": "Profile README and project directory · README โปรไฟล์และสารบัญโปรเจกต์",
-   "pushed": "2026-12-09",
+   "pushed": "2026-12-24",
    "pages": null,
    "license": "CC-BY-4.0",
    "clones_14d": 32,
@@ -1672,7 +1672,7 @@
    "name": "nanobotco.github.io",
    "url": "https://github.com/NaNoBotCo/nanobotco.github.io",
    "description": "NaN — คุณแนน. Personal portal. It gets done today.",
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/nanobotco.github.io/",
    "license": "CC-BY-4.0",
    "clones_14d": 32,
@@ -1687,8 +1687,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 7,
-   "cloners_14d": 6,
+   "clones_14d": 8,
+   "cloners_14d": 7,
    "views_14d": 2,
    "viewers_14d": 1
   },
@@ -1701,6 +1701,18 @@
    "license": "CC-BY-4.0",
    "clones_14d": 12,
    "cloners_14d": 11,
+   "views_14d": 0,
+   "viewers_14d": 0
+  },
+  {
+   "name": "nightwing",
+   "url": "https://github.com/NaNoBotCo/nightwing",
+   "description": "A guessing game that learns from its rounds: the game, 285 recorded machine rounds in one format, and the tools that turn rounds into lessons",
+   "pushed": "2026-12-24",
+   "pages": null,
+   "license": "MIT",
+   "clones_14d": 0,
+   "cloners_14d": 0,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1720,7 +1732,7 @@
    "name": "offramp",
    "url": "https://github.com/NaNoBotCo/offramp",
    "description": "The manual for getting paid in crypto and spending it locally without a local bank account · คู่มือรับเงินเป็นคริปโตและใช้จ่ายในไทย โดยไม่มีบัญชีธนาคารไทย",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/offramp/",
    "license": "CC-BY-4.0",
    "clones_14d": 215,
@@ -1876,7 +1888,7 @@
    "name": "prostar-magic",
    "url": "https://github.com/NaNoBotCo/prostar-magic",
    "description": "One page for Prostar Magic Shop, Kotchasarn Road, Chiang Mai: props with prices, a LINE order list, shows, lessons, hours, the walk from Tha Phae Gate. · ร้านมายากล Prostar ถนนคชสาร เชียงใหม่ — อุปกรณ์พร้อมราคา สั่งทาง LINE การแสดง และคอร์สสอน",
-   "pushed": "2026-10-20",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/prostar-magic/",
    "license": "CC-BY-4.0",
    "clones_14d": 9,
@@ -1891,8 +1903,8 @@
    "pushed": "2026-12-21",
    "pages": "https://nanobotco.github.io/quantum-computing/",
    "license": "MIT",
-   "clones_14d": 32,
-   "cloners_14d": 21,
+   "clones_14d": 33,
+   "cloners_14d": 22,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1948,7 +1960,7 @@
    "name": "rules-nobody-made",
    "url": "https://github.com/NaNoBotCo/rules-nobody-made",
    "description": "Rules Nobody Made: a dated record of the rules Claude Code sessions wrote into NaN's instructions without her say, with her corrections. English and Thai",
-   "pushed": "2026-11-28",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/rules-nobody-made/",
    "license": "CC-BY-4.0",
    "clones_14d": 12,
@@ -1996,11 +2008,11 @@
    "name": "split-screen",
    "url": "https://github.com/NaNoBotCo/split-screen",
    "description": "RFK Jr. on one side, the thing on the other: a catalog of split-screen pictures, Sept 2023 to today, with the math.",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/split-screen/",
    "license": "CC-BY-4.0",
-   "clones_14d": 444,
-   "cloners_14d": 173,
+   "clones_14d": 484,
+   "cloners_14d": 188,
    "views_14d": 1,
    "viewers_14d": 1
   },

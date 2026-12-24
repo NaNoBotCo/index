@@ -1,182 +1,182 @@
 {
- "read": "2026-12-24",
+ "read": "2026-12-25",
  "counts": {
   "lanna-manuscripts#0": {
    "value": 6986,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sqlite",
    "source": "/Users/annikapeacock/Developer/claude code projects/manuscript-crawler/crawler/catalog.db"
   },
   "lanna-manuscripts#1": {
    "value": 120178,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sqlite",
    "source": "/Users/annikapeacock/Developer/claude code projects/manuscript-crawler/crawler/catalog.db"
   },
   "motdang#0": {
    "value": 99664,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "local_json_len",
    "source": "/Users/annikapeacock/Developer/claude code projects/mot-dang/data/canonical/cm.json, /Users/annikapeacock/Developer/claude code projects/mot-dang/data/canonical/cr.json"
   },
   "motdang#1": {
-   "value": 102892,
-   "read": "2026-12-24",
+   "value": 107295,
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://motdang.net/sitemap.xml"
   },
   "amulet-market#0": {
    "value": 23294,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sqlite",
    "source": "/Users/annikapeacock/Developer/claude code projects/manuscript-crawler/crawler/catalog.db"
   },
   "hf-trade-words#0": {
-   "value": 2185,
-   "read": "2026-12-24",
+   "value": 2311,
+   "read": "2026-12-25",
    "method": "hf_rows",
    "source": "NaNoBotCo/thai-trade-words-chiang-mai"
   },
   "hf-trade-words#1": {
-   "value": 29,
-   "read": "2026-12-24",
+   "value": 39,
+   "read": "2026-12-25",
    "method": "hf_downloads",
    "source": "NaNoBotCo/thai-trade-words-chiang-mai"
   },
   "hf-rtgs-lexicon#0": {
-   "value": 694,
-   "read": "2026-12-24",
+   "value": 937,
+   "read": "2026-12-25",
    "method": "hf_rows",
    "source": "NaNoBotCo/thai-rtgs-romanisation-lexicon"
   },
   "hf-rtgs-lexicon#1": {
-   "value": 48,
-   "read": "2026-12-24",
+   "value": 51,
+   "read": "2026-12-25",
    "method": "hf_downloads",
    "source": "NaNoBotCo/thai-rtgs-romanisation-lexicon"
   },
   "hf-romanisation-benchmark#0": {
    "value": 153948,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "hf_rows",
    "source": "NaNoBotCo/thai-place-name-romanisation-benchmark"
   },
   "hf-romanisation-benchmark#1": {
-   "value": 23,
-   "read": "2026-12-24",
+   "value": 30,
+   "read": "2026-12-25",
    "method": "hf_downloads",
    "source": "NaNoBotCo/thai-place-name-romanisation-benchmark"
   },
   "hf-motdang-export#0": {
-   "value": 26,
-   "read": "2026-12-24",
+   "value": 36,
+   "read": "2026-12-25",
    "method": "hf_downloads",
    "source": "NaNoBotCo/mot-dang-chiang-mai-chiang-rai"
   },
   "carolina-barbecue#0": {
    "value": 179,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "json_key",
    "source": "https://nanobotco.github.io/carolina-barbecue/api/nodes.json"
   },
   "buffalo-wings#0": {
    "value": 158,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "json_key",
    "source": "https://nanobotco.github.io/buffalo-wings/api/nodes.json"
   },
   "basque-tables#0": {
    "value": 29,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "json_len",
    "source": "https://nanobotco.github.io/basque-tables/api/places.json"
   },
   "pink-box#0": {
    "value": 10686,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "json_key",
    "source": "https://nanobotco.github.io/pink-box/api/places.json"
   },
   "pinot-country#0": {
    "value": 3055,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "json_key",
    "source": "https://nanobotco.github.io/pinot-noir/api/cellars.json"
   },
   "care-abroad#0": {
    "value": 17543,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "json_key",
    "source": "https://nanobotco.github.io/care-abroad/api/facilities.json"
   },
   "amulet-atlas#0": {
    "value": 286,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "json_key",
    "source": "https://nanobotco.github.io/amulet-atlas/api/nodes.json"
   },
   "uptake#0": {
    "value": 18,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "jsonl_lines",
    "source": "https://nanobotco.github.io/uptake/corpus.jsonl"
   },
   "st-expedite#0": {
    "value": 177,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "local_geojson_features",
    "source": "/Users/annikapeacock/Developer/claude code projects/st-expedite-wiki/geo/shrines.geojson"
   },
   "amulet-essentials#0": {
    "value": 83,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "local_json_key",
    "source": "/Users/annikapeacock/Developer/claude code projects/amulet-essentials/build/api/kinds.json"
   },
   "site:motdang.net": {
-   "value": 102892,
-   "read": "2026-12-24",
+   "value": 107295,
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://motdang.net/sitemap.xml"
   },
   "site:ask.motdang.net": {
    "value": 1,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://ask.motdang.net/sitemap.xml"
   },
   "site:ai.motdang.net": {
    "value": 1,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://ai.motdang.net/sitemap.xml"
   },
   "site:demo.motdang.net": {
    "value": 1,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://demo.motdang.net/sitemap.xml"
   },
   "site:wichaa.net": {
    "value": 9921,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://wichaa.net/sitemap.xml"
   },
   "site:defiant.to": {
    "value": 133,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://defiant.to/sitemap.xml"
   },
   "site:hongdam.net": {
    "value": 1043,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://hongdam.net/sitemap.xml"
   },
   "site:hakfarang.net": {
-   "stale": "2026-12-24",
+   "stale": "2026-12-25",
    "error": "HTTP Error 404: Not Found",
    "value": null,
    "method": "sitemap",
@@ -184,73 +184,73 @@
   },
   "site:offrampt.net": {
    "value": 94,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://offrampt.net/sitemap.xml"
   },
   "site:nanobotco.github.io": {
    "value": 951,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/sitemap.xml"
   },
   "site:basque-tables": {
    "value": 206,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/basque-tables/sitemap.xml"
   },
   "site:carolina-barbecue": {
    "value": 199,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/carolina-barbecue/sitemap.xml"
   },
   "site:pinot-noir": {
    "value": 164,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/pinot-noir/sitemap.xml"
   },
   "site:buffalo-wings": {
    "value": 185,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/buffalo-wings/sitemap.xml"
   },
   "site:pink-box": {
    "value": 156,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/pink-box/sitemap.xml"
   },
   "site:care-abroad": {
    "value": 365,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/care-abroad/sitemap.xml"
   },
   "site:amulet-atlas": {
    "value": 606,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/amulet-atlas/sitemap.xml"
   },
   "site:thairoots": {
    "value": 4,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/thairoots/sitemap.xml"
   },
   "site:uptake": {
    "value": 15,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/uptake/sitemap.xml"
   },
   "site:index": {
    "value": 6,
-   "read": "2026-12-24",
+   "read": "2026-12-25",
    "method": "sitemap",
    "source": "https://nanobotco.github.io/index/sitemap.xml"
   }
@@ -263,8 +263,8 @@
    "pushed": "2026-10-21",
    "pages": "https://nanobotco.github.io/100-days/",
    "license": "CC-BY-4.0",
-   "clones_14d": 6,
-   "cloners_14d": 6,
+   "clones_14d": 7,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -659,8 +659,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/city-kit/",
    "license": "MIT",
-   "clones_14d": 5,
-   "cloners_14d": 5,
+   "clones_14d": 6,
+   "cloners_14d": 6,
    "views_14d": 1,
    "viewers_14d": 1
   },
@@ -728,7 +728,7 @@
    "name": "defiant",
    "url": "https://github.com/NaNoBotCo/defiant",
    "description": "defiant.to — US expat services & medical tourism concierge, Chiang Mai. American healthcare is bullshit; this is the exit map. · บริการสำหรับชาวอเมริกันในเชียงใหม่ และการท่องเที่ยวเชิงการแพทย์",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/defiant/",
    "license": "CC-BY-4.0",
    "clones_14d": 440,
@@ -884,7 +884,7 @@
    "name": "field",
    "url": "https://github.com/NaNoBotCo/field",
    "description": "ภาคสนาม · Field — street-level capture for Mot Dang: 360° frames from a motorbike, signs read, places added to the map. Photos + data CC BY 4.0.",
-   "pushed": "2026-10-20",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/field/",
    "license": "MIT",
    "clones_14d": 2595,
@@ -1112,7 +1112,7 @@
    "name": "index",
    "url": "https://github.com/NaNoBotCo/index",
    "description": "Everything NaNoBotCo holds, counted once, at one address · ทุกอย่างที่ NaNoBotCo มี นับครั้งเดียว ในที่อยู่เดียว",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/index/",
    "license": "CC-BY-4.0",
    "clones_14d": 202,
@@ -1151,8 +1151,8 @@
    "pushed": "2026-10-03",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 14,
-   "cloners_14d": 13,
+   "clones_14d": 15,
+   "cloners_14d": 14,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1163,8 +1163,8 @@
    "pushed": "2026-10-20",
    "pages": "https://nanobotco.github.io/khom-loi/",
    "license": "CC-BY-4.0",
-   "clones_14d": 6,
-   "cloners_14d": 6,
+   "clones_14d": 7,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1223,8 +1223,8 @@
    "pushed": "2026-09-18",
    "pages": "https://nanobotco.github.io/Lanna/",
    "license": "CC-BY-4.0",
-   "clones_14d": 9,
-   "cloners_14d": 9,
+   "clones_14d": 10,
+   "cloners_14d": 10,
    "views_14d": 5,
    "viewers_14d": 1
   },
@@ -1235,8 +1235,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 6,
-   "cloners_14d": 6,
+   "clones_14d": 7,
+   "cloners_14d": 7,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1379,8 +1379,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 10,
-   "cloners_14d": 9,
+   "clones_14d": 11,
+   "cloners_14d": 10,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1412,7 +1412,7 @@
    "name": "NaNoBotCo",
    "url": "https://github.com/NaNoBotCo/NaNoBotCo",
    "description": "Profile README and project directory · README โปรไฟล์และสารบัญโปรเจกต์",
-   "pushed": "2026-12-09",
+   "pushed": "2026-12-24",
    "pages": null,
    "license": "CC-BY-4.0",
    "clones_14d": 32,
@@ -1424,7 +1424,7 @@
    "name": "nanobotco.github.io",
    "url": "https://github.com/NaNoBotCo/nanobotco.github.io",
    "description": "NaN — คุณแนน. Personal portal. It gets done today.",
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/nanobotco.github.io/",
    "license": "CC-BY-4.0",
    "clones_14d": 32,
@@ -1439,8 +1439,8 @@
    "pushed": "2026-09-18",
    "pages": null,
    "license": "CC-BY-4.0",
-   "clones_14d": 7,
-   "cloners_14d": 6,
+   "clones_14d": 8,
+   "cloners_14d": 7,
    "views_14d": 2,
    "viewers_14d": 1
   },
@@ -1453,6 +1453,18 @@
    "license": "CC-BY-4.0",
    "clones_14d": 12,
    "cloners_14d": 11,
+   "views_14d": 0,
+   "viewers_14d": 0
+  },
+  {
+   "name": "nightwing",
+   "url": "https://github.com/NaNoBotCo/nightwing",
+   "description": "A guessing game that learns from its rounds: the game, 285 recorded machine rounds in one format, and the tools that turn rounds into lessons",
+   "pushed": "2026-12-24",
+   "pages": null,
+   "license": "MIT",
+   "clones_14d": 0,
+   "cloners_14d": 0,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1472,7 +1484,7 @@
    "name": "offramp",
    "url": "https://github.com/NaNoBotCo/offramp",
    "description": "The manual for getting paid in crypto and spending it locally without a local bank account · คู่มือรับเงินเป็นคริปโตและใช้จ่ายในไทย โดยไม่มีบัญชีธนาคารไทย",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/offramp/",
    "license": "CC-BY-4.0",
    "clones_14d": 215,
@@ -1628,7 +1640,7 @@
    "name": "prostar-magic",
    "url": "https://github.com/NaNoBotCo/prostar-magic",
    "description": "One page for Prostar Magic Shop, Kotchasarn Road, Chiang Mai: props with prices, a LINE order list, shows, lessons, hours, the walk from Tha Phae Gate. · ร้านมายากล Prostar ถนนคชสาร เชียงใหม่ — อุปกรณ์พร้อมราคา สั่งทาง LINE การแสดง และคอร์สสอน",
-   "pushed": "2026-10-20",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/prostar-magic/",
    "license": "CC-BY-4.0",
    "clones_14d": 9,
@@ -1643,8 +1655,8 @@
    "pushed": "2026-12-21",
    "pages": "https://nanobotco.github.io/quantum-computing/",
    "license": "MIT",
-   "clones_14d": 32,
-   "cloners_14d": 21,
+   "clones_14d": 33,
+   "cloners_14d": 22,
    "views_14d": 0,
    "viewers_14d": 0
   },
@@ -1700,7 +1712,7 @@
    "name": "rules-nobody-made",
    "url": "https://github.com/NaNoBotCo/rules-nobody-made",
    "description": "Rules Nobody Made: a dated record of the rules Claude Code sessions wrote into NaN's instructions without her say, with her corrections. English and Thai",
-   "pushed": "2026-11-28",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/rules-nobody-made/",
    "license": "CC-BY-4.0",
    "clones_14d": 12,
@@ -1748,11 +1760,11 @@
    "name": "split-screen",
    "url": "https://github.com/NaNoBotCo/split-screen",
    "description": "RFK Jr. on one side, the thing on the other: a catalog of split-screen pictures, Sept 2023 to today, with the math.",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "pages": "https://nanobotco.github.io/split-screen/",
    "license": "CC-BY-4.0",
-   "clones_14d": 444,
-   "cloners_14d": 173,
+   "clones_14d": 484,
+   "cloners_14d": 188,
    "views_14d": 1,
    "viewers_14d": 1
   },
