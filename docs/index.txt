@@ -4,8 +4,8 @@ Counted 2026-12-24 · Peacock, Nan · nan@motdang.net
 ==============================================================================
 
 TOTALS
-  corpora 18 · records 318,987 · sites 20 · pages 116,942 · repositories 100
-  fourteen days: 6,556 clones by 1,351 machines · 39 human viewers · dataset downloads 126
+  corpora 18 · records 318,985 · sites 20 · pages 116,943 · repositories 147
+  fourteen days: 14,861 clones by 3,458 machines · 46 human viewers · dataset downloads 126
 
 PRICE
   attribution: free, with attribution — name the work and link back
@@ -15,21 +15,21 @@ CORPORA
 ------------------------------------------------------------------------------
   Lanna manuscripts
     Tai Tham and Khom manuscripts crawled from the Digital Library of Northern Thai Manuscripts, catalogued and published as a wiki
-    6,986 manuscripts (last read 2026-12-24) · 120,178 page images (last read 2026-12-24)
+    6,986 manuscripts · 120,178 page images
     https://wichaa.net/
     provenance: each manuscript names its source library and shelfmark; page images served from R2
     licence: CC BY 4.0 · DOI: none yet
 
   Mot Dang
     Thai-first city directory for Chiang Mai and Chiang Rai: places, hours, phones, pins, shelves and answer pages
-    99,666 place records · 102,892 pages
+    99,664 place records · 102,892 pages
     https://motdang.net/
     provenance: record-level sources on every place; field-level provenance in the Hugging Face export
     licence: CC BY 4.0 · DOI: none yet
 
   Amulet market
     Thai amulet listings read from Lazada Thailand, with the vernacular vocabulary they carry
-    23,294 listings (last read 2026-12-24)
+    23,294 listings
     https://wichaa.net/
     provenance: each item keeps its source id and the search page it came from
     licence: CC BY 4.0 · DOI: none yet
@@ -147,7 +147,7 @@ SITES
   demo.motdang.net                  1 pages   white-label-ai, guest demo   https://demo.motdang.net
   wichaa.net                    9,921 pages   the hub   https://wichaa.net
   defiant.to                      133 pages   the company   https://defiant.to
-  hongdam.net                   1,042 pages   cards   https://hongdam.net
+  hongdam.net                   1,043 pages   cards   https://hongdam.net
   hakfarang.net                     — pages   ฮักฝรั่ง   https://hakfarang.net
   offrampt.net                     94 pages   offramp   https://offrampt.net
   nanobotco.github.io             951 pages   portal and the HODIE ledger   https://nanobotco.github.io
@@ -264,6 +264,53 @@ REPOSITORIES — fourteen days of traffic
   nanobotco.github.io                 19 machines ·    32 clones ·   0 viewers · CC-BY-4.0
   neurovizr-decoded                    6 machines ·     7 clones ·   1 viewers · CC-BY-4.0
   newlife-stock                       11 machines ·    12 clones ·   0 viewers · CC-BY-4.0
+  nitpick                              8 machines ·     8 clones ·   0 viewers · CC-BY-4.0
+  offramp                            101 machines ·   215 clones ·   0 viewers · CC-BY-4.0
+  onemansideshow                       6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  open-weights                         5 machines ·     6 clones ·   0 viewers · NOASSERTION
+  p-vs-np                          1,450 machines · 7,218 clones ·   0 viewers · CC-BY-4.0
+  pct                                  8 machines ·     8 clones ·   0 viewers · CC-BY-4.0
+  pdf-tool                            10 machines ·    10 clones ·   0 viewers · CC-BY-4.0
+  pells                                6 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  phnom-penh                           8 machines ·     8 clones ·   0 viewers · CC-BY-4.0
+  php-patch                           16 machines ·    17 clones ·   0 viewers · —
+  pike-place-market                    8 machines ·     8 clones ·   0 viewers · CC-BY-4.0
+  pink-box                             7 machines ·     8 clones ·   0 viewers · CC-BY-4.0
+  pinot-noir                          12 machines ·    13 clones ·   0 viewers · CC-BY-4.0
+  poplucky                            13 machines ·    14 clones ·   1 viewers · CC-BY-4.0
+  prostar-magic                        7 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  quantum-computing                   21 machines ·    32 clones ·   0 viewers · MIT
+  rain-chiang-mai                      5 machines ·     5 clones ·   0 viewers · CC-BY-4.0
+  red-ant-plan                         6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  rhine                                6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  rtp                                  8 machines ·     9 clones ·   0 viewers · NOASSERTION
+  rules-nobody-made                    9 machines ·    12 clones ·   0 viewers · CC-BY-4.0
+  scanner                              8 machines ·     8 clones ·   0 viewers · MIT
+  ship-to-thailand                     7 machines ·     8 clones ·   1 viewers · CC-BY-4.0
+  skipdjt                             10 machines ·    12 clones ·   0 viewers · CC-BY-4.0
+  split-screen                       173 machines ·   444 clones ·   1 viewers · CC-BY-4.0
+  st-expedite-wiki                    15 machines ·    15 clones ·   0 viewers · CC-BY-4.0
+  stocktake                            6 machines ·     6 clones ·   0 viewers · CC-BY-4.0
+  suan-kham                            8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  swanbot                             11 machines ·    11 clones ·   0 viewers · CC-BY-4.0
+  talking-board                        7 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  taoist-oracle                        5 machines ·     5 clones ·   2 viewers · CC-BY-4.0
+  thai-answers                         6 machines ·     7 clones ·   0 viewers · CC-BY-4.0
+  thai-time                            9 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  thairoots                           11 machines ·    13 clones ·   0 viewers · CC-BY-4.0
+  tham-luang                           9 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  the-plan                             9 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  the-white-cut                        5 machines ·     6 clones ·   0 viewers · —
+  these-days                           7 machines ·     7 clones ·   0 viewers · —
+  thread-silver-coffee                 5 machines ·     5 clones ·   0 viewers · CC-BY-4.0
+  three-body                          15 machines ·    16 clones ·   2 viewers · MIT
+  time-crystals                       12 machines ·    19 clones ·   0 viewers · CC-BY-4.0
+  uptake                              10 machines ·    10 clones ·   0 viewers · CC-BY-SA-4.0
+  voight-kampff-data                   8 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  voynich                              8 machines ·    11 clones ·   0 viewers · CC-BY-4.0
+  warp-and-weft                        9 machines ·     9 clones ·   0 viewers · CC-BY-4.0
+  wichaa-vault                        10 machines ·    11 clones ·   0 viewers · CC-BY-4.0
+  yandex-bots                          4 machines ·     5 clones ·   0 viewers · CC-BY-4.0
 
 ==============================================================================
 Machine copies: https://nanobotco.github.io/index/assets.json · https://nanobotco.github.io/index/catalog.jsonld · https://nanobotco.github.io/index/llms.txt
