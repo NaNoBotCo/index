@@ -86,7 +86,7 @@ with cf.ThreadPoolExecutor(8) as ex:
 # repositories: the account's public repos, their licence, and fourteen days of traffic
 repos = []
 try:
-    lst = json.loads(subprocess.run(["gh", "api", "users/NaNoBotCo/repos?per_page=100&type=owner"], capture_output=True, text=True, check=True).stdout)
+    lst = json.loads(subprocess.run(["gh", "api", "--paginate", "users/NaNoBotCo/repos?per_page=100&type=owner"], capture_output=True, text=True, check=True).stdout)
     for r in sorted(lst, key=lambda x: x["name"].lower()):
         if r["private"] or r["archived"] or r["fork"]: continue
         row = {"name": r["name"], "url": r["html_url"], "description": r.get("description") or "", "pushed": r["pushed_at"][:10],

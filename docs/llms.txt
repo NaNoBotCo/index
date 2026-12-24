@@ -9,7 +9,7 @@
 ## Corpora
 
 - [Lanna manuscripts](https://wichaa.net/): Tai Tham and Khom manuscripts crawled from the Digital Library of Northern Thai Manuscripts, catalogued and published as a wiki. 6,986 manuscripts.
-- [Mot Dang](https://motdang.net/): Thai-first city directory for Chiang Mai and Chiang Rai: places, hours, phones, pins, shelves and answer pages. 99,666 place records.
+- [Mot Dang](https://motdang.net/): Thai-first city directory for Chiang Mai and Chiang Rai: places, hours, phones, pins, shelves and answer pages. 99,664 place records.
 - [Amulet market](https://wichaa.net/): Thai amulet listings read from Lazada Thailand, with the vernacular vocabulary they carry. 23,294 listings.
 - [Thai trade words, Chiang Mai](https://huggingface.co/datasets/NaNoBotCo/thai-trade-words-chiang-mai): signage compounds and trade terms with glosses and readings, plus administrative names. 2,185 rows.
 - [Thai RTGS romanisation lexicon](https://huggingface.co/datasets/NaNoBotCo/thai-rtgs-romanisation-lexicon): irregular readings, loanwords, place and brand names for the Royal Thai General System of Transcription. 694 rows.
@@ -152,6 +152,53 @@
 - [nanobotco.github.io](https://github.com/NaNoBotCo/nanobotco.github.io): NaN — คุณแนน. Personal portal. It gets done today.
 - [neurovizr-decoded](https://github.com/NaNoBotCo/neurovizr-decoded): Stdlib FFT teardown of a light and sound neurostimulation device · แกะการทำงานของเครื่องกระตุ้นสมองด้วยแสงและเสียง ด้วย FFT
 - [newlife-stock](https://github.com/NaNoBotCo/newlife-stock): Newlife Impex Stock — search, filter and sort 1,031 medicines Newlife Impex of Nagpur lists on IndiaMART. · ค้นหายา 1,031 รายการของ Newlife Impex
+- [nitpick](https://github.com/NaNoBotCo/nitpick): Nitpick — the Mac reads 360° street photos first and hands a model only the pieces it could not settle, at about a quarter of the context. · อ่านป้ายจากภาพ 360° ประหยัดโมเดล
+- [offramp](https://github.com/NaNoBotCo/offramp): The manual for getting paid in crypto and spending it locally without a local bank account · คู่มือรับเงินเป็นคริปโตและใช้จ่ายในไทย โดยไม่มีบัญชีธนาคารไทย
+- [onemansideshow](https://github.com/NaNoBotCo/onemansideshow): The One Man Sideshow: a free Claude Code kit for running many projects alone, and the page that sells setup. MIT code, CC BY 4.0 page. · ชุดเครื่องมือ Claude Code ฟรี สำหรับคนทำงานคนเดียวหลายโปรเจกต์ พร้อมบริการติดตั้ง
+- [open-weights](https://github.com/NaNoBotCo/open-weights): Open Weights · ตำราเปิด — OpenCode on open-weights models through Workers AI: a big-type launcher, a chat window in English and Thai, tested on seven models. · ใช้โมเดลเปิดแทน Claude
+- [p-vs-np](https://github.com/NaNoBotCo/p-vs-np): P vs NP as a ghost story with sources: can every answer easy to check also be easy to find? English and Thai
+- [pct](https://github.com/NaNoBotCo/pct): The Pacific Crest Trail, Mexico to Canada: the trail drawn in stars, photographs south to north, towns, fire and snow maps. · เส้นทางแปซิฟิกเครสต์ จากเม็กซิโกถึงแคนาดา
+- [pdf-tool](https://github.com/NaNoBotCo/pdf-tool): A numbered-menu PDF toolbox — tables to Excel, split, sign, merge, extract · เครื่องมือ PDF แบบเลือกเมนูด้วยตัวเลข — ตารางเป็น Excel แยก ลงชื่อ รวม
+- [pells](https://github.com/NaNoBotCo/pells): Pells — bank and card statements in; a ledger checked against the printed balances and a Bates-numbered production out. A kit for a Mac. · จากใบแจ้งยอดสู่ชุดเอกสารใส่เลขหน้า
+- [phnom-penh](https://github.com/NaNoBotCo/phnom-penh): Psar Phnom Penh — Phnom Penh near and now: 73,337 places, the river, the moon, the holidays, a Grab ride to any of them. English, ไทย, ខ្មែរ. · พนมเปญ ใกล้และตอนนี้
+- [php-patch](https://github.com/NaNoBotCo/php-patch): The PHP Patch: PHP2Shell (CVE-2026-109618, CVE-2026-109619) explained — meaning, who is exposed, how to fix
+- [pike-place-market](https://github.com/NaNoBotCo/pike-place-market): A directory and GIS map of the Pike Place Market Historical District, Seattle — 12.83 acres, 153 licensed businesses, and the dates the city has on them. · ไดเรกทอรีและแผนที่ตลาดไพค์เพลส ซีแอตเทิล
+- [pink-box](https://github.com/NaNoBotCo/pink-box): Pink Box — a directory of the American mom-and-pop donut shop: cake or raised, egg rolls in the case, and who's been up since two · ร้านโดนัทของครอบครัวในอเมริกา
+- [pinot-noir](https://github.com/NaNoBotCo/pinot-noir): A directory of pinot noir: the vine, the ground, the cellars, the words — and a long read on Santa Maria tri-tip. One JSON record per node, with per-field provenance. · ไวน์ปิโนต์นัวร์ — องุ่น ดิน โรงบ่ม และถ้อยคำ
+- [poplucky](https://github.com/NaNoBotCo/poplucky): Poplucky — a collector's catalogue for Pop Mart blind boxes. Faceted, trilingual (EN/TH/ZH), and open about what it doesn't know. · แคตตาล็อกสำหรับนักสะสมกล่องสุ่ม Pop Mart สามภาษา
+- [prostar-magic](https://github.com/NaNoBotCo/prostar-magic): One page for Prostar Magic Shop, Kotchasarn Road, Chiang Mai: props with prices, a LINE order list, shows, lessons, hours, the walk from Tha Phae Gate. · ร้านมายากล Prostar ถนนคชสาร เชียงใหม่ — อุปกรณ์พร้อมราคา สั่งทาง LINE การแสดง และคอร์สสอน
+- [quantum-computing](https://github.com/NaNoBotCo/quantum-computing): The history and theory of quantum computing in plain words, with animated demos; refreshed weekly · ประวัติและทฤษฎีคอมพิวเตอร์ควอนตัม เล่าง่ายๆ พร้อมภาพเคลื่อนไหว
+- [rain-chiang-mai](https://github.com/NaNoBotCo/rain-chiang-mai): Rain in Chiang Mai — live radar and forecast, the rain clock, royal rainmaking, the Ping floods, the legends of rain. · ฝนเชียงใหม่ เรดาร์สดและตำนาน
+- [red-ant-plan](https://github.com/NaNoBotCo/red-ant-plan): The Red Ant Plan: motdang's business plan as toys, in five languages
+- [rhine](https://github.com/NaNoBotCo/rhine): The Rhine Deck — take J.B. Rhine's Duke ESP card and dice tests against a server that deals and checks; tallies for people and robots. · ทดสอบ ESP แบบไรน์ คนกับบอต
+- [rtp](https://github.com/NaNoBotCo/rtp): UK managed-service-provider channel map — company-level, from public sources · แผนที่ช่องทางผู้ให้บริการไอที (MSP) ในสหราชอาณาจักร จากแหล่งข้อมูลสาธารณะ
+- [rules-nobody-made](https://github.com/NaNoBotCo/rules-nobody-made): Rules Nobody Made: a dated record of the rules Claude Code sessions wrote into NaN's instructions without her say, with her corrections. English and Thai
+- [scanner](https://github.com/NaNoBotCo/scanner): A page scanner that runs in the phone's browser: capture, straighten, flatten, sign, PDF. · สแกนเอกสารในเบราว์เซอร์มือถือ — ถ่าย ปรับให้ตรง ลงชื่อ ออกเป็น PDF
+- [ship-to-thailand](https://github.com/NaNoBotCo/ship-to-thailand): Shipping personal effects from the US to Thailand by sea — Send2Thai's prices, a cost calculator, and the Chiang Mai end as a Mot Dang net. EN + TH.
+- [skipdjt](https://github.com/NaNoBotCo/skipdjt): Skip DJT — fare comparison for people who'd rather not fly from Palm Beach (PBI/DJT). Fort Lauderdale and Miami were cheaper on 11 of 11 routes checked. · เปรียบเทียบค่าตั๋วเครื่องบิน สำหรับคนที่ไม่อยากบินจากปาล์มบีช
+- [split-screen](https://github.com/NaNoBotCo/split-screen): RFK Jr. on one side, the thing on the other: a catalog of split-screen pictures, Sept 2023 to today, with the math.
+- [st-expedite-wiki](https://github.com/NaNoBotCo/st-expedite-wiki): Bilingual Saint-Expédit devotional-tradition wiki with a verified inventory · วิกิสองภาษาเรื่องการบูชานักบุญเอ็กซ์เปดิตุส
+- [stocktake](https://github.com/NaNoBotCo/stocktake): Re-derives what actually exists across all your projects, domains, and Cloudflare Workers — instead of remembering it · นับใหม่ว่ามีอะไรอยู่ในทุกโปรเจกต์ โดเมน และ Cloudflare Workers
+- [suan-kham](https://github.com/NaNoBotCo/suan-kham): สวนคำ The Word Garden: 180 Thai head words, each grown as a fractal tree of its senses and compounds
+- [swanbot](https://github.com/NaNoBotCo/swanbot): A black-swan-aware trading and agent utility · เครื่องมือเทรดที่คิดถึงหงส์ดำ (เหตุการณ์ไม่คาดฝัน)
+- [talking-board](https://github.com/NaNoBotCo/talking-board): A parlour talking board — bots in the empty seats, a lens on the planchette, a notebook for what comes through. กระดานวิญญาณ
+- [taoist-oracle](https://github.com/NaNoBotCo/taoist-oracle): Stdlib Chinese and Taoist divination engine — I Ching, Plum Blossom, Wen Wang Gua, Bazi · เครื่องทำนายแบบจีนและเต๋า — อี้จิง เหมยฮวา ปาจื้อ
+- [thai-answers](https://github.com/NaNoBotCo/thai-answers): Evergreen answers to real Facebook-group questions, over a venue catalog · คำตอบสำหรับคำถามที่วนกลับมาในกลุ่มเฟซบุ๊ก
+- [thai-time](https://github.com/NaNoBotCo/thai-time): Telling Time in Thai — the six-hour spoken clock of gong and drum, the 24-hour clock, the coconut water clock, Lanna's sixteen watches; a live dial. · บอกเวลาแบบไทย
+- [thairoots](https://github.com/NaNoBotCo/thairoots): รากศัพท์ Thai Roots — a Hans Wehr-style root dictionary of Thai: Pali/Sanskrit roots, native morpheme families, sound-change keys, and a word decomposer.
+- [tham-luang](https://github.com/NaNoBotCo/tham-luang): Tham Luang, Drawn — the 2018 cave rescue drawn with math: the flooded way in, the 38 × 72 cm squeeze, the way out, and those we remember. · ถ้ำหลวง วาดด้วยคณิต
+- [the-plan](https://github.com/NaNoBotCo/the-plan): Mot Dang's pitch deck: a business plan in twelve dimensions, for an audience of robots
+- [the-white-cut](https://github.com/NaNoBotCo/the-white-cut): The White Cut — campaign site concept for a barber in Chiang Mai: services, map, booking, and a back office on the device. · เว็บร้านตัดผม The White Cut เชียงใหม่
+- [these-days](https://github.com/NaNoBotCo/these-days): So what are you staying busy with these days? · ช่วงนี้ยุ่งอยู่กับอะไรบ้าง
+- [thread-silver-coffee](https://github.com/NaNoBotCo/thread-silver-coffee): Thread, Silver, Coffee — a market for the makers of the Akha, Hmong, Iu Mien, Lahu, Lisu and Karen peoples, with Cultural Crossroads Asia. Drawn in stitches.
+- [three-body](https://github.com/NaNoBotCo/three-body): The mathematics of the three-body problem in plain words: 13 chapters, 34 equations each read out loud, 9 periodic orbits found here rather than copied, 10 browser demos, and the whole thing in 30 lines of Python. · คณิตศาสตร์ของปัญหาสามวัตถุ เล่าด้วยภาษาง่ายๆ 13 บท พร้อมเดโมในเบราว์เซอร์
+- [time-crystals](https://github.com/NaNoBotCo/time-crystals): Time Crystals, Drawn: magnets kicked in rhythm, a jar that won't heat up, foam beads lifted by sound, and a 45-second film. English and Thai
+- [uptake](https://github.com/NaNoBotCo/uptake): Uptake — publishing for machines that copy. A field manual for the web after search, built on 14 days of repository traffic: 961 clones from 501 distinct machines against 36 page views. Text and data CC BY-SA 4.0. · คู่มือเผยแพร่เว็บให้เครื่องที่คัดลอกอ่าน ในยุคหลังเสิร์ชเอนจิน
+- [voight-kampff-data](https://github.com/NaNoBotCo/voight-kampff-data): Every bot request to motdang.net and hongdam.net since 8 Sept 2026, one row each, to the second: network, Cloudflare data centre, TLS fingerprint, round trip. Monthly Parquet in releases. CC BY 4.0.
+- [voynich](https://github.com/NaNoBotCo/voynich): The Voynich Manuscript — how people try to read it: the book, its owners, its date, and live toys for transcription, word counts and word grammar. · ข้อเขียนวอยนิช
+- [warp-and-weft](https://github.com/NaNoBotCo/warp-and-weft): Warp and Weft — silk drawn by arithmetic: a loom weaving a Khmer shawl, the draft as a matrix product, ikat, satins by number theory. EN, TH, KM. · เส้นยืนเส้นพุ่ง ไหมวาดด้วยคณิต
+- [wichaa-vault](https://github.com/NaNoBotCo/wichaa-vault): Obsidian authoring vault behind the wichaa knowledge base · คลัง Obsidian เบื้องหลังฐานความรู้วิชา
+- [yandex-bots](https://github.com/NaNoBotCo/yandex-bots): The Crawler Went Quiet: drone strikes on Yandex data centres, 8-11 Oct 2026, read hour by hour from Cloudflare Radar. English and Thai
 
 ## Terms
 
