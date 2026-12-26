@@ -928,6 +928,17 @@
       "repo": "https://github.com/NaNoBotCo/p-vs-np"
     },
     {
+      "id": "lacunamancy",
+      "name": "Lacunamancy",
+      "th": "ลาคูนาแมนซี ทำนายจากช่องว่าง",
+      "url": "https://nanobotco.github.io/lacunamancy/",
+      "note": "Divination by the gaps, and a computer science toy: a circle through any three words, Wikipedia articles or places, and the entries nearest its rim, its edges and its holes",
+      "lane": "directory",
+      "audience": "all",
+      "sitemap": "https://nanobotco.github.io/lacunamancy/sitemap.xml",
+      "repo": "https://github.com/NaNoBotCo/lacunamancy"
+    },
+    {
       "id": "patreon",
       "name": "Patreon",
       "url": "https://www.patreon.com/nanobotco",
